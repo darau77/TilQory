@@ -1,0 +1,737 @@
+﻿Repository,Screen,Access,License tag,Rows • all languages,Modality,URL
+1xCodeteam/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/1xCodeteam/wikipedia
+Abzalbek89/corpus_clean,Corpus lead,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/Abzalbek89/corpus_clean
+Abzalbek89/corpus_clean_tokenized,Corpus lead,Listed,apache-2.0,100K<n<1M,Unknown,https://huggingface.co/datasets/Abzalbek89/corpus_clean_tokenized
+AiHazz/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/AiHazz/wikipedia
+AiHazz/wikipedia2,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/AiHazz/wikipedia2
+AspectRS/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/AspectRS/wikipedia
+Dragnoz/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Dragnoz/wikipedia
+Edytas/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Edytas/wikipedia
+GGUFGuy/wikipedia-viewer,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/GGUFGuy/wikipedia-viewer
+Gockph/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Gockph/wikipedia
+KoryD207/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/KoryD207/wikipedia
+Monarch700/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Monarch700/wikipedia
+NeuML/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/NeuML/wikipedia
+PiotrSty/kazakh-open-corpus,Corpus lead,Listed,other,1M<n<10M,"tabular, text",https://huggingface.co/datasets/PiotrSty/kazakh-open-corpus
+PrinceZaman/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/PrinceZaman/wikipedia
+Rajface345/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/Rajface345/wikipedia
+Sadatsami/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Sadatsami/wikipedia
+TilQazyna/Til-Corpus,Corpus lead,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/Til-Corpus
+TilQazyna/Til-Corpus-exp078,Corpus lead,Gated,cc-by-4.0,10M<n<100M,text,https://huggingface.co/datasets/TilQazyna/Til-Corpus-exp078
+TilQazyna/kazakh-web-corpus-news,Corpus lead,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/kazakh-web-corpus-news
+TilQazyna/kazakh-web-corpus-psf,Corpus lead,Gated,apache-2.0,n<1K,"document, text",https://huggingface.co/datasets/TilQazyna/kazakh-web-corpus-psf
+akahana/wikipedia-full,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/akahana/wikipedia-full
+akpsahan/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/akpsahan/wikipedia
+aloginfile/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/aloginfile/wikipedia
+amandyk/kazakh_wiki_articles,Corpus lead,Listed,afl-3.0,1K<n<10K,text,https://huggingface.co/datasets/amandyk/kazakh_wiki_articles
+anisafifi/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/anisafifi/wikipedia
+bgub/wikipedia-mds,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/bgub/wikipedia-mds
+biggraph-ai/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/biggraph-ai/wikipedia
+chris951027/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/chris951027/wikipedia
+d0rj/SNeG-data-1.0,Corpus lead,Listed,odc-by,1M<n<10M,"tabular, text",https://huggingface.co/datasets/d0rj/SNeG-data-1.0
+erenyeager-1/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/erenyeager-1/wikipedia
+ffatty/plaintext-wikipedia-full-kazakh,Corpus lead,Listed,cc-by-sa-4.0,100K<n<1M,"text, timeseries",https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kazakh
+graelo/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/graelo/wikipedia
+jessteru/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/jessteru/wikipedia
+khulnasoft/banglawiki,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/khulnasoft/banglawiki
+knightcy/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/knightcy/wikipedia
+krist67/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/krist67/wikipedia
+kurumikz/Cleaned-Kazakh-Wikipedia,Corpus lead,Listed,odc-by,100K<n<1M,text,https://huggingface.co/datasets/kurumikz/Cleaned-Kazakh-Wikipedia
+kurumikz/Kazakh_news_corpus,Corpus lead,Listed,cc-by-nc-4.0,n<1K,text,https://huggingface.co/datasets/kurumikz/Kazakh_news_corpus
+kurumikz/telegram-corpus-russian-kazakh,Corpus lead,Listed,cc-by-nc-sa-4.0,1M<n<10M,text,https://huggingface.co/datasets/kurumikz/telegram-corpus-russian-kazakh
+legacy-datasets/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/legacy-datasets/wikipedia
+leonflux/FLX-wikipedia-rev-AUDITED-int,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/leonflux/FLX-wikipedia-rev-AUDITED-int
+lewoniewski/wikipedia-citation-index,Corpus lead,Listed,apache-2.0,10M<n<100M,"tabular, text",https://huggingface.co/datasets/lewoniewski/wikipedia-citation-index
+lewoniewski/wikipedia_quality_wikirank,Corpus lead,Listed,apache-2.0,10M<n<100M,"tabular, text",https://huggingface.co/datasets/lewoniewski/wikipedia_quality_wikirank
+livinNector/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/livinNector/wikipedia
+milord-x/KazNU-OCR-Layout-dataset,Corpus lead,Listed,mit,Unknown,Unknown,https://huggingface.co/datasets/milord-x/KazNU-OCR-Layout-dataset
+mq3/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/mq3/wikipedia
+mrdavidalv/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/mrdavidalv/wikipedia
+neppord/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/neppord/wikipedia
+obadakr/commonswire,Corpus lead,Listed,other,100K<n<1M,"tabular, text",https://huggingface.co/datasets/obadakr/commonswire
+olm/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/olm/wikipedia
+omarkamali/wikipedia-monthly,Corpus lead,Listed,cc-by-sa-4.0,100M<n<1B,text,https://huggingface.co/datasets/omarkamali/wikipedia-monthly
+openskyml/wikipedia,Corpus lead,Gated,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/openskyml/wikipedia
+oscar-corpus/OSCAR-2109,Corpus lead,Gated,cc0-1.0,n>1T,Unknown,https://huggingface.co/datasets/oscar-corpus/OSCAR-2109
+oscar-corpus/OSCAR-2201,Corpus lead,Gated,cc0-1.0,Unknown,Unknown,https://huggingface.co/datasets/oscar-corpus/OSCAR-2201
+oscar-corpus/oscar,Corpus lead,Gated,cc0-1.0,100K<n<1M,Unknown,https://huggingface.co/datasets/oscar-corpus/oscar
+pkupie/mc2_corpus,Corpus lead,Gated,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/pkupie/mc2_corpus
+polyglot-tagger/wikipedia-language-snippets-filtered,Corpus lead,Listed,cc-by-sa-3.0,10M<n<100M,text,https://huggingface.co/datasets/polyglot-tagger/wikipedia-language-snippets-filtered
+rancper/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/rancper/wikipedia
+recursal/SuperWikiNEXT-32B,Corpus lead,Listed,cc-by-sa-3.0,100K<n<1M,text,https://huggingface.co/datasets/recursal/SuperWikiNEXT-32B
+reyoung/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",n<1K,Unknown,https://huggingface.co/datasets/reyoung/wikipedia
+sssOrganization/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/sssOrganization/wikipedia
+stukenov/sozkz-corpus-balanced-kk-gpt2-v1,Corpus lead,Gated,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-balanced-kk-gpt2-v1
+stukenov/sozkz-corpus-clean-kk-pretrain-v2,Corpus lead,Gated,apache-2.0,1M<n<10M,Unknown,https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-kk-pretrain-v2
+stukenov/sozkz-corpus-clean-v3,Corpus lead,Gated,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-v3
+stukenov/sozkz-corpus-dedup-kk-web-v1,Corpus lead,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-dedup-kk-web-v1
+stukenov/sozkz-corpus-raw-kk-multi-v1,Corpus lead,Gated,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-raw-kk-multi-v1
+stukenov/sozkz-corpus-segmented-kk-v1,Corpus lead,Gated,mit,10M<n<100M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-segmented-kk-v1
+wannaphong/wikipedia-monthly,Corpus lead,Listed,cc-by-sa-4.0,1M<n<10M,text,https://huggingface.co/datasets/wannaphong/wikipedia-monthly
+wikimedia/wikidata-title-desc,Corpus lead,Listed,cc-by-sa-4.0,100M<n<1B,text,https://huggingface.co/datasets/wikimedia/wikidata-title-desc
+wikimedia/wikipedia,Corpus lead,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/wikimedia/wikipedia
+salyamq/kk-corpus-v1,Derivative,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/salyamq/kk-corpus-v1
+Abzalbek89/kk-tokenizer-fertility-baseline,Evaluation risk,Listed,apache-2.0,n<1K,Unknown,https://huggingface.co/datasets/Abzalbek89/kk-tokenizer-fertility-baseline
+Adilbai/kzgov-budget-data,Evaluation risk,Listed,cc-by-4.0,n<1K,"tabular, text",https://huggingface.co/datasets/Adilbai/kzgov-budget-data
+African-Languages-Lab/proxy-mt-translations,Evaluation risk,Gated,other,10M<n<100M,text,https://huggingface.co/datasets/African-Languages-Lab/proxy-mt-translations
+Almheiri/MultIdiom,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,text,https://huggingface.co/datasets/Almheiri/MultIdiom
+Arailym-tleubayeva/Kazakh-Scientific-Abstracts-2013-2026,Evaluation risk,Listed,apache-2.0,1K<n<10K,"tabular, text",https://huggingface.co/datasets/Arailym-tleubayeva/Kazakh-Scientific-Abstracts-2013-2026
+Arailym-tleubayeva/KazakhLawCorpus,Evaluation risk,Listed,apache-2.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/Arailym-tleubayeva/KazakhLawCorpus
+Arailym-tleubayeva/KazakhLawCorpus-clean,Evaluation risk,Listed,cc-by-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/Arailym-tleubayeva/KazakhLawCorpus-clean
+Arailym-tleubayeva/KazakhTextDuplicatesv2.0,Evaluation risk,Listed,apache-2.0,100K<n<1M,Unknown,https://huggingface.co/datasets/Arailym-tleubayeva/KazakhTextDuplicatesv2.0
+Arailym-tleubayeva/LegalRAG,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/Arailym-tleubayeva/LegalRAG
+Arailym-tleubayeva/legalup-laws,Evaluation risk,Listed,other,100K<n<1M,text,https://huggingface.co/datasets/Arailym-tleubayeva/legalup-laws
+BidirLM/BidirLM-Contrastive,Evaluation risk,Listed,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/BidirLM/BidirLM-Contrastive
+DGurgurov/CLaS-Bench,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/DGurgurov/CLaS-Bench
+Davlan/sib200,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/Davlan/sib200
+Davlan/sib200_14classes,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/Davlan/sib200_14classes
+HYUKI5/CohereLabs__include-base-44,Evaluation risk,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/HYUKI5/CohereLabs__include-base-44
+HYUKI5/Davlan__sib200,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/HYUKI5/Davlan__sib200
+HYUKI5/facebook__belebele,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/HYUKI5/facebook__belebele
+HYUKI5/google__xtreme,Evaluation risk,Listed,"apache-2.0, cc-by-4.0, cc-by-2.0, cc-by-sa-4.0, other, cc-by-nc-4.0",1M<n<10M,text,https://huggingface.co/datasets/HYUKI5/google__xtreme
+Helsinki-NLP/OpenSubtitles2024,Evaluation risk,Gated,odc-by,100M<n<1B,text,https://huggingface.co/datasets/Helsinki-NLP/OpenSubtitles2024
+ISSAI-data-contamination/Modality-Project-Combined-Benchmarks,Evaluation risk,Listed,Unknown,1K<n<10K,"audio, image, text",https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Combined-Benchmarks
+ISSAI-data-contamination/Modality-Project-Evaluation-Samples,Evaluation risk,Listed,Unknown,n<1K,"audio, image, text",https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Evaluation-Samples
+InternationalQazaqLanguageSociety/Qazaq_Language_Benchmark_Suite,Evaluation risk,Gated,other,10K<n<100K,text,https://huggingface.co/datasets/InternationalQazaqLanguageSociety/Qazaq_Language_Benchmark_Suite
+Iztezzy/ent-prep-kazakhstan,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/Iztezzy/ent-prep-kazakhstan
+KaniTTS-research-team/MOSS-TTS-ky-kk-bench,Evaluation risk,Listed,other,1K<n<10K,"audio, tabular, text",https://huggingface.co/datasets/KaniTTS-research-team/MOSS-TTS-ky-kk-bench
+Loudness-ai/piper-voices-ranked,Evaluation risk,Listed,other,1K<n<10K,"audio, text",https://huggingface.co/datasets/Loudness-ai/piper-voices-ranked
+MBZUAI/KazMMLU,Evaluation risk,Listed,cc-by-nc-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/MBZUAI/KazMMLU
+Maisoncreo/turkicshield-kazakh-cross-script-benchmarks,Evaluation risk,Listed,cc-by-4.0,n<1K,"tabular, text",https://huggingface.co/datasets/Maisoncreo/turkicshield-kazakh-cross-script-benchmarks
+MukhammedTogmanov/last,Evaluation risk,Listed,cc-by-nc-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/MukhammedTogmanov/last
+Omar-2002/kz_benchmark_data,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/Omar-2002/kz_benchmark_data
+OpenVoiceOS/tts-test-sentence,Evaluation risk,Listed,cc0-1.0,n<1K,Unknown,https://huggingface.co/datasets/OpenVoiceOS/tts-test-sentence
+PhysShell/adiletcodex,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/PhysShell/adiletcodex
+PoetryMTEB/MultilingualPoetryThemeClassification,Evaluation risk,Listed,other,10K<n<100K,text,https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification
+PolyAI/EARS-bench,Evaluation risk,Listed,cc-by-nc-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/PolyAI/EARS-bench
+Qwen/BabelArena,Evaluation risk,Listed,apache-2.0,10K<n<100K,Unknown,https://huggingface.co/datasets/Qwen/BabelArena
+RedBullet12/kazqad-bge-m3-index,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/RedBullet12/kazqad-bge-m3-index
+RenaissanceLabsEU/global-decisions-v1,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,text,https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1
+RicardoRei/wmt-da-human-evaluation,Evaluation risk,Listed,apache-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/RicardoRei/wmt-da-human-evaluation
+Rmano-Rudeson/kazidiom-preview,Evaluation risk,Listed,Unknown,n<1K,text,https://huggingface.co/datasets/Rmano-Rudeson/kazidiom-preview
+Sherkhan243/KZ-RU-EN-CodeSwitch-TTS-Bench,Evaluation risk,Listed,mit,n<1K,"audio, text",https://huggingface.co/datasets/Sherkhan243/KZ-RU-EN-CodeSwitch-TTS-Bench
+Taj3316/sib200,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/Taj3316/sib200
+TiWu-Lab/f2llmv2-backup,Evaluation risk,Listed,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/TiWu-Lab/f2llmv2-backup
+TilQazyna/Til-OCR-Books-Eval-KK-v1,Evaluation risk,Gated,other,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1
+TilQazyna/kazakh-morpho-experiments,Evaluation risk,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/kazakh-morpho-experiments
+TilQazyna/kazakh-terms-evaluation,Evaluation risk,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/kazakh-terms-evaluation
+Tim2190/kaz-rag-search-benchmark,Evaluation risk,Listed,cc-by-sa-4.0,1K<n<10K,text,https://huggingface.co/datasets/Tim2190/kaz-rag-search-benchmark
+Tim2190/kazakh-codeswitch-asr,Evaluation risk,Listed,cc-by-4.0,n<1K,"audio, text",https://huggingface.co/datasets/Tim2190/kazakh-codeswitch-asr
+VedaLabs/wit_base,Evaluation risk,Listed,cc-by-sa-4.0,1M<n<10M,"image, text",https://huggingface.co/datasets/VedaLabs/wit_base
+WueNLP/belebele-fleurs,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/WueNLP/belebele-fleurs
+WueNLP/mvl-sib,Evaluation risk,Listed,cc-by-sa-4.0,1K<n<10K,Unknown,https://huggingface.co/datasets/WueNLP/mvl-sib
+Yersultan03/kazbench,Evaluation risk,Listed,cc-by-4.0,n<1K,text,https://huggingface.co/datasets/Yersultan03/kazbench
+af5553g/flores_101,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/af5553g/flores_101
+agentlans/LinguaNova,Evaluation risk,Listed,Unknown,100K<n<1M,text,https://huggingface.co/datasets/agentlans/LinguaNova
+agentlans/high-quality-multilingual-sentences,Evaluation risk,Listed,cc-by-4.0,1M<n<10M,text,https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences
+agentlans/multilingual-sentences,Evaluation risk,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/agentlans/multilingual-sentences
+ahmedheakl/DocAtlas-Bench,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/ahmedheakl/DocAtlas-Bench
+aiana94/polynews-parallel,Evaluation risk,Listed,cc-by-nc-4.0,1M<n<10M,text,https://huggingface.co/datasets/aiana94/polynews-parallel
+aitu-kazakh-asr/kazakh-dnh-gec-benchmark,Evaluation risk,Gated,cc-by-nc-4.0,10K<n<100K,"audio, tabular, text",https://huggingface.co/datasets/aitu-kazakh-asr/kazakh-dnh-gec-benchmark
+akpsahan/wiktionary,Evaluation risk,Listed,cc-by-sa-4.0,100M<n<1B,"tabular, text",https://huggingface.co/datasets/akpsahan/wiktionary
+almaz-nlp/lsgr,Evaluation risk,Listed,cc-by-4.0,Unknown,Unknown,https://huggingface.co/datasets/almaz-nlp/lsgr
+arupiku/amazon-products-ru-kk,Evaluation risk,Gated,other,100K<n<1M,"image, text",https://huggingface.co/datasets/arupiku/amazon-products-ru-kk
+asdcsadcasd/KazakhTextDuplicatesv2.0,Evaluation risk,Listed,apache-2.0,100K<n<1M,Unknown,https://huggingface.co/datasets/asdcsadcasd/KazakhTextDuplicatesv2.0
+bigdata-blockchain-center/itfest2026-kazakh-legal-rag,Evaluation risk,Listed,cc-by-4.0,n<1K,text,https://huggingface.co/datasets/bigdata-blockchain-center/itfest2026-kazakh-legal-rag
+bobur-m/adiletcodex,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/bobur-m/adiletcodex
+bosonai/Higgs-Multilingual-Eval,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval
+chaewanC/TRILOGUE,Evaluation risk,Gated,other,10K<n<100K,"audio, text",https://huggingface.co/datasets/chaewanC/TRILOGUE
+codefuse-ai/F2LLM-v2,Evaluation risk,Listed,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/codefuse-ai/F2LLM-v2
+dadodido/mif-verified-multilingual,Evaluation risk,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/dadodido/mif-verified-multilingual
+danish-foundation-models/multi-ifeval,Evaluation risk,Listed,cc-by-nc-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/danish-foundation-models/multi-ifeval
+diaslmb/eaeu-guardrail-bench-v0,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/diaslmb/eaeu-guardrail-bench-v0
+dijihax/Dataset,Evaluation risk,Gated,apache-2.0,n>1T,Unknown,https://huggingface.co/datasets/dijihax/Dataset
+facebook/2M-Belebele,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,"tabular, text, audio",https://huggingface.co/datasets/facebook/2M-Belebele
+facebook/belebele,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/facebook/belebele
+facebook/flores,Evaluation risk,Gated,cc-by-sa-4.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/facebook/flores
+farabi-lab/API_Discovery_Retrieval_Augmented_Calling,Evaluation risk,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/API_Discovery_Retrieval_Augmented_Calling
+farabi-lab/Multiple-Choice-Questions,Evaluation risk,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Multiple-Choice-Questions
+farabi-lab/Retrieval-Augmented-Question-Answering,Evaluation risk,Gated,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/Retrieval-Augmented-Question-Answering
+gentaiscool/bitext_sib200_miners,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/gentaiscool/bitext_sib200_miners
+google/xtreme,Evaluation risk,Listed,"apache-2.0, cc-by-4.0, cc-by-2.0, cc-by-sa-4.0, other, cc-by-nc-4.0",1M<n<10M,text,https://huggingface.co/datasets/google/xtreme
+gsarti/flores_101,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/gsarti/flores_101
+henrygagnier/kazakh-ocr,Evaluation risk,Listed,mit,1K<n<10K,Unknown,https://huggingface.co/datasets/henrygagnier/kazakh-ocr
+hltcoe/megawika-report-generation,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/hltcoe/megawika-report-generation
+idobrovolskyi/cyrillic-vs-latin-tokenization,Evaluation risk,Listed,apache-2.0,1K<n<10K,Unknown,https://huggingface.co/datasets/idobrovolskyi/cyrillic-vs-latin-tokenization
+ikhlasulakmalh/sci-rho,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/ikhlasulakmalh/sci-rho
+ilyastas/katalog-ai,Evaluation risk,Listed,mit,n<1K,text,https://huggingface.co/datasets/ilyastas/katalog-ai
+impresso-project/nel-mgenre-trie,Evaluation risk,Listed,cc-by-nc-4.0,10M<n<100M,Unknown,https://huggingface.co/datasets/impresso-project/nel-mgenre-trie
+inclusionAI/NSFA_Benchmarks,Evaluation risk,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks
+issai/BeyneleBench,Evaluation risk,Listed,cc-by-4.0,n<1K,"image, text",https://huggingface.co/datasets/issai/BeyneleBench
+issai/BeyneleBench-Generated,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,"image, text",https://huggingface.co/datasets/issai/BeyneleBench-Generated
+issai/IFBench_Kazakh,Evaluation risk,Listed,apache-2.0,n<1K,text,https://huggingface.co/datasets/issai/IFBench_Kazakh
+issai/MMBench_Kazakh,Evaluation risk,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/MMBench_Kazakh
+issai/MMLU-Pro_Kazakh_Russian,Evaluation risk,Listed,mit,10K<n<100K,"tabular, text",https://huggingface.co/datasets/issai/MMLU-Pro_Kazakh_Russian
+issai/MMLU_Kazakh,Evaluation risk,Listed,mit,10K<n<100K,text,https://huggingface.co/datasets/issai/MMLU_Kazakh
+issai/MMLU_Redux_2.0_Kazakh,Evaluation risk,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/issai/MMLU_Redux_2.0_Kazakh
+issai/OCRBench-Kazakh,Evaluation risk,Listed,apache-2.0,n<1K,"image, text",https://huggingface.co/datasets/issai/OCRBench-Kazakh
+issai/RAGBench_Kazakh,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/issai/RAGBench_Kazakh
+issai/kazqad-retrieval,Evaluation risk,Gated,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/issai/kazqad-retrieval
+issai/web_search_experiments,Evaluation risk,Listed,cc-by-nc-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/issai/web_search_experiments
+izhx/mewsli-x,Evaluation risk,Listed,apache-2.0,n<1K,text,https://huggingface.co/datasets/izhx/mewsli-x
+jake-anto/wiktionary,Evaluation risk,Listed,cc-by-sa-4.0,100M<n<1B,"tabular, text",https://huggingface.co/datasets/jake-anto/wiktionary
+jeffbrian/flores_101,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/jeffbrian/flores_101
+kyrgyz-ai/asr-benchmark,Evaluation risk,Listed,other,1K<n<10K,"audio, tabular, text",https://huggingface.co/datasets/kyrgyz-ai/asr-benchmark
+kz-transformers/mmlu-translated-kk,Evaluation risk,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/kz-transformers/mmlu-translated-kk
+lab260/LRLspoof,Evaluation risk,Listed,cc-by-nc-4.0,1M<n<10M,Unknown,https://huggingface.co/datasets/lab260/LRLspoof
+md-nishat-008/mHumanEval-Benchmark,Evaluation risk,Listed,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/md-nishat-008/mHumanEval-Benchmark
+med-alex/belebele_for_qa_kaz,Evaluation risk,Listed,Unknown,n<1K,text,https://huggingface.co/datasets/med-alex/belebele_for_qa_kaz
+meer3305/flores,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/meer3305/flores
+meetkai/kazakh-asr-eval,Evaluation risk,Listed,"cc-by-4.0, cc0-1.0, mit",1K<n<10K,"audio, text",https://huggingface.co/datasets/meetkai/kazakh-asr-eval
+mikaberidze/belebele-ftp,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/mikaberidze/belebele-ftp
+mrlbenchmarks/global-piqa-nonparallel,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,"image, tabular, text",https://huggingface.co/datasets/mrlbenchmarks/global-piqa-nonparallel
+mteb/belebele,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/mteb/belebele
+nassimjp/quran,Evaluation risk,Listed,other,1M<n<10M,"tabular, text",https://huggingface.co/datasets/nassimjp/quran
+neulab/PangeaBench-flores,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/neulab/PangeaBench-flores
+newmean-ai/pii-dataset,Evaluation risk,Listed,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/newmean-ai/pii-dataset
+nineninesix/multilingual-tts-benchmark,Evaluation risk,Listed,cc0-1.0,100K<n<1M,"audio, tabular, text",https://huggingface.co/datasets/nineninesix/multilingual-tts-benchmark
+nlpai-lab/mlaire-belebele,Evaluation risk,Listed,cc-by-sa-4.0,10M<n<100M,text,https://huggingface.co/datasets/nlpai-lab/mlaire-belebele
+norbertm/whisper-eval-rare-languages-csv,Evaluation risk,Listed,mit,Unknown,Unknown,https://huggingface.co/datasets/norbertm/whisper-eval-rare-languages-csv
+nur-dev/farabi-answerability-scenario-groups,Evaluation risk,Gated,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/nur-dev/farabi-answerability-scenario-groups
+nur-dev/farabi-text-workbench,Evaluation risk,Gated,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/nur-dev/farabi-text-workbench
+nur-dev/multilingual-robot-grounding-causal-audit,Evaluation risk,Listed,cc-by-4.0,n<1K,Unknown,https://huggingface.co/datasets/nur-dev/multilingual-robot-grounding-causal-audit
+nyuuzyou/cdnpdf-presentations-part1,Evaluation risk,Listed,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/nyuuzyou/cdnpdf-presentations-part1
+nyuuzyou/cdnpdf-presentations-part2,Evaluation risk,Listed,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/nyuuzyou/cdnpdf-presentations-part2
+nyuuzyou/classnotes,Evaluation risk,Listed,cc-by-nc-3.0,10K<n<100K,text,https://huggingface.co/datasets/nyuuzyou/classnotes
+nyuuzyou/ppt4web,Evaluation risk,Listed,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/nyuuzyou/ppt4web
+nyuuzyou/pptonline,Evaluation risk,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/nyuuzyou/pptonline
+nyuuzyou/prezentacii,Evaluation risk,Listed,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/nyuuzyou/prezentacii
+nyuuzyou/uchitelya,Evaluation risk,Listed,cc0-1.0,100K<n<1M,text,https://huggingface.co/datasets/nyuuzyou/uchitelya
+omarkamali/wikipedia-labels,Evaluation risk,Listed,cc-by-sa-4.0,n<1K,"tabular, text",https://huggingface.co/datasets/omarkamali/wikipedia-labels
+openlanguagedata/flores_plus,Evaluation risk,Gated,cc-by-sa-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/openlanguagedata/flores_plus
+pkupie/milic-eval,Evaluation risk,Gated,mit,Unknown,Unknown,https://huggingface.co/datasets/pkupie/milic-eval
+prajwalpujari16/token-atlas-benchmark,Evaluation risk,Listed,apache-2.0,n<1K,"tabular, text",https://huggingface.co/datasets/prajwalpujari16/token-atlas-benchmark
+quranlab/quran,Evaluation risk,Listed,other,1M<n<10M,"tabular, text",https://huggingface.co/datasets/quranlab/quran
+raiym76/kazlawbench,Evaluation risk,Listed,cc-by-nc-sa-4.0,1K<n<10K,text,https://huggingface.co/datasets/raiym76/kazlawbench
+rileykim/multilingual-image-text-translation,Evaluation risk,Listed,mit,1K<n<10K,"image, text",https://huggingface.co/datasets/rileykim/multilingual-image-text-translation
+robinhad/long_flores,Evaluation risk,Gated,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/robinhad/long_flores
+severo/flores_101,Evaluation risk,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/severo/flores_101
+shyngys879/Kazakh-Wiki-RAG-Dataset,Evaluation risk,Listed,cc-by-sa-4.0,10K<n<100K,text,https://huggingface.co/datasets/shyngys879/Kazakh-Wiki-RAG-Dataset
+spectralbranding/r15-ai-search-metamerism,Evaluation risk,Listed,cc-by-4.0,n<1K,"tabular, text",https://huggingface.co/datasets/spectralbranding/r15-ai-search-metamerism
+stukenov/sozkz-corpus-gec-benchmark-kk-v1,Evaluation risk,Gated,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-gec-benchmark-kk-v1
+tahmedge/MM-JudgeBench,Evaluation risk,Listed,Unknown,100K<n<1M,"image, text",https://huggingface.co/datasets/tahmedge/MM-JudgeBench
+tulipfarmai/huntsman-scrape-dataset-v1,Evaluation risk,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1
+whooray/belebele,Evaluation risk,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/whooray/belebele
+wikimedia/wit_base,Evaluation risk,Listed,cc-by-sa-4.0,1M<n<10M,"image, text",https://huggingface.co/datasets/wikimedia/wit_base
+yasalma/TUNSEV-turkic-benchmark,Evaluation risk,Gated,other,10K<n<100K,Unknown,https://huggingface.co/datasets/yasalma/TUNSEV-turkic-benchmark
+ymoslem/wmt-da-human-evaluation-long-context,Evaluation risk,Listed,apache-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/ymoslem/wmt-da-human-evaluation-long-context
+yoh/modular-sentence-encoders-sts,Evaluation risk,Listed,cc-by-nc-sa-3.0,100K<n<1M,text,https://huggingface.co/datasets/yoh/modular-sentence-encoders-sts
+zouhar/wmt-human-all,Evaluation risk,Listed,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/zouhar/wmt-human-all
+0x3/common_voice_17_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/0x3/common_voice_17_0
+AlekseyScorpi/docs_on_several_languages,Media,Listed,mit,1K<n<10K,image,https://huggingface.co/datasets/AlekseyScorpi/docs_on_several_languages
+Bake24/kozqaras,Media,Listed,cc-by-4.0,n<1K,"image, text",https://huggingface.co/datasets/Bake24/kozqaras
+Centi234/WorldSpeech,Media,Listed,cc-by-nc-4.0,10M<n<100M,"audio, text",https://huggingface.co/datasets/Centi234/WorldSpeech
+Coleslaw2211/WorldSpeech,Media,Listed,cc-by-nc-4.0,10M<n<100M,"audio, text",https://huggingface.co/datasets/Coleslaw2211/WorldSpeech
+Damilya/kazakh-restaurant,Media,Gated,cc-by-nc-4.0,Unknown,Unknown,https://huggingface.co/datasets/Damilya/kazakh-restaurant
+Darkhan04/chagatai-ner,Media,Gated,cc-by-nc-4.0,10K<n<100K,"image, text",https://huggingface.co/datasets/Darkhan04/chagatai-ner
+Darmm/darmm-ocr-kazakh-cyrillic,Media,Listed,apache-2.0,100K<n<1M,"image, text",https://huggingface.co/datasets/Darmm/darmm-ocr-kazakh-cyrillic
+Darmm/darmm-ocr-kazakh-v2,Media,Listed,apache-2.0,100K<n<1M,"image, text",https://huggingface.co/datasets/Darmm/darmm-ocr-kazakh-v2
+DataoceanAI/137712_hours_Multilingual_Corpus_for_Dolphin_ASR_Model,Media,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/DataoceanAI/137712_hours_Multilingual_Corpus_for_Dolphin_ASR_Model
+Flamme-VRM/kazakh-speech-dataset,Media,Listed,cc-by-4.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/Flamme-VRM/kazakh-speech-dataset
+FrancophonIA/Concreteness_and_imageability_lexicon,Media,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/FrancophonIA/Concreteness_and_imageability_lexicon
+HYUKI5/universal-dependencies__universal_dependencies,Media,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/HYUKI5/universal-dependencies__universal_dependencies
+ISSAI-data-contamination/GEMINI-Text-to-audio-datasets,Media,Listed,Unknown,1K<n<10K,"audio, text",https://huggingface.co/datasets/ISSAI-data-contamination/GEMINI-Text-to-audio-datasets
+ISSAI-data-contamination/GEMINI-text-to-image-datasets,Media,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/ISSAI-data-contamination/GEMINI-text-to-image-datasets
+ISSAI-data-contamination/GPT-Text-to-Audio-datasets,Media,Listed,Unknown,1K<n<10K,"audio, text",https://huggingface.co/datasets/ISSAI-data-contamination/GPT-Text-to-Audio-datasets
+ISSAI-data-contamination/GPT-text-to-image-datasets,Media,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/ISSAI-data-contamination/GPT-text-to-image-datasets
+InflexionLab/Aralas,Media,Listed,cc-by-nc-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/InflexionLab/Aralas
+InflexionLab/ISSAI-KSC2-Structured,Media,Listed,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/InflexionLab/ISSAI-KSC2-Structured
+Markiriaky/common_voice_21_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/Markiriaky/common_voice_21_0
+NCSpeech/YO-CPT-kk,Media,Listed,other,100K<n<1M,"audio, text",https://huggingface.co/datasets/NCSpeech/YO-CPT-kk
+NU-UWaterloo-MedAI/KazMedSpeech,Media,Listed,cc-by-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/NU-UWaterloo-MedAI/KazMedSpeech
+RakhatM/kk-ru-pharma-tts,Media,Gated,cc-by-nc-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/RakhatM/kk-ru-pharma-tts
+RakhatM/medical_asr_aligned_27_04,Media,Gated,cc-by-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/RakhatM/medical_asr_aligned_27_04
+Rangers/turkicocr-cyrillic,Media,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/Rangers/turkicocr-cyrillic
+Reubencf/Adaption-low-resource-doc-qa,Media,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa
+Reubencf/adaption-multilingual-doc-qa,Media,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa
+RidheshBhati/STT_MODEL,Media,Listed,Unknown,1M<n<10M,"audio, text",https://huggingface.co/datasets/RidheshBhati/STT_MODEL
+SRP-base-model-training/kazakh_speech_corpus_2,Media,Gated,Unknown,100K<n<1M,"audio, text",https://huggingface.co/datasets/SRP-base-model-training/kazakh_speech_corpus_2
+SRP-base-model-training/kazakh_speech_dataset_ksd,Media,Gated,Unknown,100K<n<1M,"audio, text",https://huggingface.co/datasets/SRP-base-model-training/kazakh_speech_dataset_ksd
+SaidzodaEng/tajik-asr-runs-2026-09,Media,Gated,other,Unknown,Unknown,https://huggingface.co/datasets/SaidzodaEng/tajik-asr-runs-2026-09
+Shirali/ISSAI_KSC_335RS_v_1_1,Media,Listed,Unknown,100K<n<1M,"audio, text",https://huggingface.co/datasets/Shirali/ISSAI_KSC_335RS_v_1_1
+Snagy22000/common_voice_17_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/Snagy22000/common_voice_17_0
+Theafricatechguy/common_voice_21_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/Theafricatechguy/common_voice_21_0
+TilQazyna/Til-Audio,Media,Gated,cc-by-4.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/TilQazyna/Til-Audio
+TilQazyna/Til-Audio-Corpus-KK-v1,Media,Gated,other,1K<n<10K,audio,https://huggingface.co/datasets/TilQazyna/Til-Audio-Corpus-KK-v1
+WueNLP/Synthdog-Multilingual-100,Media,Listed,apache-2.0,1M<n<10M,"image, text",https://huggingface.co/datasets/WueNLP/Synthdog-Multilingual-100
+WueNLP/sib-fleurs,Media,Listed,cc-by-sa-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/WueNLP/sib-fleurs
+agentlans/multilingual-digits,Media,Listed,cc-by-sa-4.0,n<1K,text,https://huggingface.co/datasets/agentlans/multilingual-digits
+ahmedheakl/docatlas_instruct,Media,Listed,cc-by-4.0,100K<n<1M,"image, text",https://huggingface.co/datasets/ahmedheakl/docatlas_instruct
+ai4kazakh/KazEmoTTS,Media,Listed,cc-by-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/ai4kazakh/KazEmoTTS
+ai4kazakh/KazakhKWS,Media,Listed,apache-2.0,1K<n<10K,"audio, text",https://huggingface.co/datasets/ai4kazakh/KazakhKWS
+ai4kazakh/KazakhTTS2,Media,Listed,cc-by-4.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/ai4kazakh/KazakhTTS2
+aiana94/polynews,Media,Listed,cc-by-nc-4.0,1M<n<10M,text,https://huggingface.co/datasets/aiana94/polynews
+alenisaw/turkicocr-cyrillic,Media,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/alenisaw/turkicocr-cyrillic
+alibayram/magibu-melez-sft,Media,Gated,cc-by-sa-4.0,10K<n<100K,"image, text",https://huggingface.co/datasets/alibayram/magibu-melez-sft
+artur-muratov/multilingual-speech-commands-15lang,Media,Listed,cc-by-4.0,1M<n<10M,"audio, text",https://huggingface.co/datasets/artur-muratov/multilingual-speech-commands-15lang
+artur-muratov/multilingual-speech-commands-15lang-zip,Media,Listed,cc-by-4.0,1M<n<10M,"audio, text",https://huggingface.co/datasets/artur-muratov/multilingual-speech-commands-15lang-zip
+artur-muratov/multilingual-speech-commands-3lang-raw,Media,Listed,cc-by-4.0,1K<n<10K,audio,https://huggingface.co/datasets/artur-muratov/multilingual-speech-commands-3lang-raw
+azamatperdeev/qazaq-kuileri,Media,Listed,Unknown,1K<n<10K,"document, tabular, text",https://huggingface.co/datasets/azamatperdeev/qazaq-kuileri
+baisalovar/Tynda-Synth-kk-ru,Media,Gated,cc-by-nc-4.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/baisalovar/Tynda-Synth-kk-ru
+basis-ai/basis-conversations-1500,Media,Gated,other,10K<n<100K,"audio, text",https://huggingface.co/datasets/basis-ai/basis-conversations-1500
+basis-ai/basis-global-emotions,Media,Gated,other,100K<n<1M,"audio, text",https://huggingface.co/datasets/basis-ai/basis-global-emotions
+disco-eth/WorldSpeech,Media,Listed,cc-by-nc-4.0,10M<n<100M,"audio, text",https://huggingface.co/datasets/disco-eth/WorldSpeech
+eldad-akhaumere/common_voice_16_0,Media,Listed,cc0-1.0,Unknown,Unknown,https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0
+esimijoq/Kazakh-Russian-Child-Directed-Speech-Corpus,Media,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/esimijoq/Kazakh-Russian-Child-Directed-Speech-Corpus
+farabi-lab/kazakh-stt,Media,Gated,afl-3.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/farabi-lab/kazakh-stt
+fsicoli/common_voice_15_0,Media,Listed,cc,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_15_0
+fsicoli/common_voice_16_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_16_0
+fsicoli/common_voice_17_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_17_0
+fsicoli/common_voice_18_0,Media,Gated,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_18_0
+fsicoli/common_voice_19_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_19_0
+fsicoli/common_voice_21_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_21_0
+fsicoli/common_voice_22_0,Media,Listed,cc0-1.0,100B<n<1T,Unknown,https://huggingface.co/datasets/fsicoli/common_voice_22_0
+herimor/voxtream3-prompts,Media,Listed,cc-by-4.0,n<1K,"audio, text",https://huggingface.co/datasets/herimor/voxtream3-prompts
+instinct-org/multilingual-tts-voice-dataset,Media,Gated,other,100K<n<1M,"audio, tabular, text",https://huggingface.co/datasets/instinct-org/multilingual-tts-voice-dataset
+instinct1912/instinct-stt-corruption-v1,Media,Gated,other,Unknown,audio,https://huggingface.co/datasets/instinct1912/instinct-stt-corruption-v1
+instinct1912/multilingual-tts-selected-speech,Media,Gated,other,10K<n<100K,"audio, text",https://huggingface.co/datasets/instinct1912/multilingual-tts-selected-speech
+issai/AI2D_Kazakh,Media,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/AI2D_Kazakh
+issai/BabyVision_Kazakh,Media,Listed,mit,n<1K,"image, text",https://huggingface.co/datasets/issai/BabyVision_Kazakh
+issai/DataFontID,Media,Listed,cc-by-nc-4.0,1M<n<10M,"image, text",https://huggingface.co/datasets/issai/DataFontID
+issai/KazMix-3,Media,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/issai/KazMix-3
+issai/KazNERD_H,Media,Listed,mit,n<1K,"audio, text",https://huggingface.co/datasets/issai/KazNERD_H
+issai/KazParaD,Media,Gated,cc-by-nc-4.0,10K<n<100K,"audio, text",https://huggingface.co/datasets/issai/KazParaD
+issai/KazakhTTS,Media,Listed,Unknown,Unknown,audio,https://huggingface.co/datasets/issai/KazakhTTS
+issai/Kazakh_Speech_Corpus_2,Media,Listed,mit,Unknown,audio,https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2
+issai/MMstar_Kazakh_Russian,Media,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/MMstar_Kazakh_Russian
+issai/MathVision_Kazakh,Media,Listed,mit,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/MathVision_Kazakh
+issai/MathVista_Kazakh,Media,Listed,cc-by-sa-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/MathVista_Kazakh
+issai/Multilingual_Speech_Dataset,Media,Listed,mit,Unknown,audio,https://huggingface.co/datasets/issai/Multilingual_Speech_Dataset
+issai/PersonaMix,Media,Listed,cc-by-4.0,1K<n<10K,audio,https://huggingface.co/datasets/issai/PersonaMix
+issai/RealWorldQA_Kazakh_Russian,Media,Listed,cc-by-4.0,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/RealWorldQA_Kazakh_Russian
+issai/Wild1024,Media,Listed,Unknown,1K<n<10K,"image, text",https://huggingface.co/datasets/issai/Wild1024
+issai/kazakh-speech-commands,Media,Listed,mit,1K<n<10K,audio,https://huggingface.co/datasets/issai/kazakh-speech-commands
+issai/kaznerd1,Media,Listed,mit,10K<n<100K,"audio, text",https://huggingface.co/datasets/issai/kaznerd1
+issai/kaznerd2,Media,Listed,mit,10K<n<100K,"audio, text",https://huggingface.co/datasets/issai/kaznerd2
+izhx/xtreme-r-udpos,Media,Listed,other,100K<n<1M,text,https://huggingface.co/datasets/izhx/xtreme-r-udpos
+jaymunshi/open-swara,Media,Listed,cc-by-sa-4.0,1K<n<10K,audio,https://huggingface.co/datasets/jaymunshi/open-swara
+lenoxaugo254/LenoxAI,Media,Gated,Unknown,1M<n<10M,Unknown,https://huggingface.co/datasets/lenoxaugo254/LenoxAI
+maristombayeva/lost-in-speech,Media,Gated,other,1K<n<10K,"audio, tabular, text",https://huggingface.co/datasets/maristombayeva/lost-in-speech
+nativemind/kene_multimodal_gift,Media,Listed,mit,n<1K,"audio, image, text",https://huggingface.co/datasets/nativemind/kene_multimodal_gift
+neversi123/omnilora-kazakh-child-mvp,Media,Listed,other,n<1K,audio,https://huggingface.co/datasets/neversi123/omnilora-kazakh-child-mvp
+pushthetempo/diarizations,Media,Listed,cc-by-4.0,n<1K,"audio, text",https://huggingface.co/datasets/pushthetempo/diarizations
+recursal/SuperWikiImage-7M,Media,Listed,Unknown,10B<n<100B,Unknown,https://huggingface.co/datasets/recursal/SuperWikiImage-7M
+rileykim/MMDoc,Media,Listed,apache-2.0,10K<n<100K,"image, text",https://huggingface.co/datasets/rileykim/MMDoc
+rtrk/kazakh-traditional-audio,Media,Listed,cc-by-nc-4.0,1K<n<10K,"audio, text",https://huggingface.co/datasets/rtrk/kazakh-traditional-audio
+ruslawik/ainavox-kazakh-preprocessed,Media,Listed,other,n<1K,"tabular, text",https://huggingface.co/datasets/ruslawik/ainavox-kazakh-preprocessed
+sarulab-speech/commonvoice22_sidon,Media,Gated,cc0-1.0,1M<n<10M,text,https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon
+sarulab-speech/yodas2_sidon,Media,Listed,cc-by-3.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/sarulab-speech/yodas2_sidon
+sejongwang/ipapack_plus_clean,Media,Listed,"cc0-1.0, cc-by-4.0, cc-by-2.0, apache-2.0, cc-by-sa-4.0",1M<n<10M,Unknown,https://huggingface.co/datasets/sejongwang/ipapack_plus_clean
+stukenov/kzcalm-mimi-codes-kk-v1,Media,Gated,cc-by-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/stukenov/kzcalm-mimi-codes-kk-v1
+stukenov/kzcalm-tts-kk-v1,Media,Gated,cc-by-sa-4.0,100K<n<1M,"audio, text",https://huggingface.co/datasets/stukenov/kzcalm-tts-kk-v1
+thekamilya/kazakh-printed-dataset,Media,Listed,apache-2.0,1K<n<10K,"image, text",https://huggingface.co/datasets/thekamilya/kazakh-printed-dataset
+treoa/turkic-ocr-generated-data,Media,Listed,cc-by-sa-4.0,100K<n<1M,"image, text",https://huggingface.co/datasets/treoa/turkic-ocr-generated-data
+universal-dependencies/universal_dependencies,Media,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/universal-dependencies/universal_dependencies
+visheratin/laion-coco-nllb,Media,Listed,cc-by-nc-4.0,100K<n<1M,"image, text",https://huggingface.co/datasets/visheratin/laion-coco-nllb
+voice-biomarkers/openslr-140-hq-Kazakh,Media,Listed,Unknown,100K<n<1M,"audio, text",https://huggingface.co/datasets/voice-biomarkers/openslr-140-hq-Kazakh
+willwade/floravox-lexicons,Media,Listed,cc-by-sa-4.0,1M<n<10M,Unknown,https://huggingface.co/datasets/willwade/floravox-lexicons
+yeshpanovrustem/kazakh_songs_asr,Media,Gated,other,1K<n<10K,"audio, text",https://huggingface.co/datasets/yeshpanovrustem/kazakh_songs_asr
+yeshpanovrustem/kazlibri,Media,Gated,Unknown,1K<n<10K,"audio, text",https://huggingface.co/datasets/yeshpanovrustem/kazlibri
+yvfu/common_voice_21_0,Media,Listed,cc0-1.0,Unknown,Unknown,https://huggingface.co/datasets/yvfu/common_voice_21_0
+zakcination/cauldron_translations_nu,Media,Listed,Unknown,10K<n<100K,"image, text",https://huggingface.co/datasets/zakcination/cauldron_translations_nu
+40u1d10t/to-train-my-model,Review,Listed,cc-by-4.0,1B<n<10B,text,https://huggingface.co/datasets/40u1d10t/to-train-my-model
+AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54,Review,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54
+AMAImedia/NOESIS-50K-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54,Review,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/AMAImedia/NOESIS-50K-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54
+AmieTorin/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/AmieTorin/product-database
+Arailym-tleubayeva/KazakhTextDuplicates,Review,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/Arailym-tleubayeva/KazakhTextDuplicates
+CCRss/chatgpt-paraphrases-kz,Review,Listed,mit,1M<n<10M,text,https://huggingface.co/datasets/CCRss/chatgpt-paraphrases-kz
+CCRss/qqp-Quora_Question_Pairs-kz,Review,Listed,mit,100K<n<1M,Unknown,https://huggingface.co/datasets/CCRss/qqp-Quora_Question_Pairs-kz
+CCRss/small-chatgpt-paraphrases-kz,Review,Listed,mit,100K<n<1M,text,https://huggingface.co/datasets/CCRss/small-chatgpt-paraphrases-kz
+CohereLabs/include-base-44,Review,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/CohereLabs/include-base-44
+CohereLabs/include-lite-44,Review,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/CohereLabs/include-lite-44
+CohereLabs/xP3x,Review,Listed,apache-2.0,100M<n<1B,text,https://huggingface.co/datasets/CohereLabs/xP3x
+DLMveloper/DLM_DataSet,Review,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/DLMveloper/DLM_DataSet
+DLMveloper/IdialDatasetSol,Review,Listed,other,1M<n<10M,text,https://huggingface.co/datasets/DLMveloper/IdialDatasetSol
+Darmm/darmm-text-generation-kazakh,Review,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/Darmm/darmm-text-generation-kazakh
+Dogear-Reader/dictionaries,Review,Listed,cc-by-sa-4.0,Unknown,Unknown,https://huggingface.co/datasets/Dogear-Reader/dictionaries
+FrancophonIA/Large-Scale_Multilingual_Disambiguation_Glosses,Review,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/FrancophonIA/Large-Scale_Multilingual_Disambiguation_Glosses
+FrancophonIA/W2C,Review,Listed,cc-by-sa-3.0,100M<n<1B,text,https://huggingface.co/datasets/FrancophonIA/W2C
+HPLT/HPLT2.0_cleaned,Review,Listed,cc0-1.0,1B<n<10B,"tabular, text, timeseries",https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
+HPLT/hplt_monolingual_v1_2,Review,Listed,cc0-1.0,n>1T,Unknown,https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2
+HashimAliii/openfoodfacts-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/HashimAliii/openfoodfacts-database
+HuggingFaceFW/finepdfs-edu,Review,Listed,odc-by,10M<n<100M,"tabular, text",https://huggingface.co/datasets/HuggingFaceFW/finepdfs-edu
+Muennighoff/xP3x-sample,Review,Listed,apache-2.0,100M<n<1B,Unknown,https://huggingface.co/datasets/Muennighoff/xP3x-sample
+PeterKol/jobcannon-psychometric-responses,Review,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/PeterKol/jobcannon-psychometric-responses
+Qrzysztof/functiongemma-prepaid-cards-tool-calling,Review,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/Qrzysztof/functiongemma-prepaid-cards-tool-calling
+Qrzysztof/functiongemma-prepaid-cards-tool-calling-v2,Review,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/Qrzysztof/functiongemma-prepaid-cards-tool-calling-v2
+R3iwan/kazakh_names,Review,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/R3iwan/kazakh_names
+Rafi757/Hugs,Review,Listed,odc-by,10M<n<100M,"tabular, text",https://huggingface.co/datasets/Rafi757/Hugs
+RichardAlanLee/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/RichardAlanLee/product-database
+SRP-base-model-training/sft_data,Review,Gated,Unknown,1M<n<10M,text,https://huggingface.co/datasets/SRP-base-model-training/sft_data
+SagiAbd/Kazakh-Literature-Collection,Review,Listed,Unknown,n<1K,text,https://huggingface.co/datasets/SagiAbd/Kazakh-Literature-Collection
+Sakalti/Saka-Alpaca-v1,Review,Listed,apache-2.0,n<1K,text,https://huggingface.co/datasets/Sakalti/Saka-Alpaca-v1
+TheAminat/headhunter-kazakhstan-all-regions,Review,Listed,cc-by-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/TheAminat/headhunter-kazakhstan-all-regions
+TilQazyna/Til-GEC,Review,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/TilQazyna/Til-GEC
+TilQazyna/Til-GEC-v2,Review,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/TilQazyna/Til-GEC-v2
+TilQazyna/Til-Morphology,Review,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/Til-Morphology
+TilQazyna/Til-Parallel,Review,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/Til-Parallel
+TilQazyna/Til-Presentations-v1,Review,Gated,mit,n<1K,document,https://huggingface.co/datasets/TilQazyna/Til-Presentations-v1
+TilQazyna/Til-Terminology,Review,Gated,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/TilQazyna/Til-Terminology
+TilQazyna/Til-vocab-morphbpe-96k-kkrumix-v1,Review,Gated,mit,n<1K,text,https://huggingface.co/datasets/TilQazyna/Til-vocab-morphbpe-96k-kkrumix-v1
+TilQazyna/kazakh-morpho-grammar,Review,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/kazakh-morpho-grammar
+TilQazyna/kazakh-terms-50k,Review,Gated,apache-2.0,10K<n<100K,Unknown,https://huggingface.co/datasets/TilQazyna/kazakh-terms-50k
+TilQazyna/kazakh-terms-8k,Review,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/kazakh-terms-8k
+TilQazyna/til-kk-classify-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-classify-v1
+TilQazyna/til-kk-expand-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-expand-v1
+TilQazyna/til-kk-gen-v1,Review,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/til-kk-gen-v1
+TilQazyna/til-kk-intent-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-intent-v1
+TilQazyna/til-kk-keywords-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-keywords-v1
+TilQazyna/til-kk-mt-kk-en-v1,Review,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/til-kk-mt-kk-en-v1
+TilQazyna/til-kk-ner-v1,Review,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/til-kk-ner-v1
+TilQazyna/til-kk-normalize-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-normalize-v1
+TilQazyna/til-kk-qa-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-qa-v1
+TilQazyna/til-kk-qagen-v1,Review,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/til-kk-qagen-v1
+TilQazyna/til-kk-rag-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-rag-v1
+TilQazyna/til-kk-rephrase-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-rephrase-v1
+TilQazyna/til-kk-simplify-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-simplify-v1
+TilQazyna/til-kk-summ-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-summ-v1
+TilQazyna/til-kk-title-v1,Review,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/til-kk-title-v1
+Tilya203/Tilya,Review,Gated,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/Tilya203/Tilya
+Tremulo/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/Tremulo/product-database
+Viet-Mistral/CulturaY,Review,Listed,cc-by-4.0,1B<n<10B,text,https://huggingface.co/datasets/Viet-Mistral/CulturaY
+Vikhrmodels/OpenHermes-2.5-kz,Review,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/Vikhrmodels/OpenHermes-2.5-kz
+Web3Survivor/Survivor,Review,Listed,odc-by,10M<n<100M,"tabular, text",https://huggingface.co/datasets/Web3Survivor/Survivor
+YK909/biology-olympiad-sorted-kk-ru-en,Review,Listed,other,10K<n<100K,"document, tabular, text",https://huggingface.co/datasets/YK909/biology-olympiad-sorted-kk-ru-en
+agentlans/bluesky,Review,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/agentlans/bluesky
+agentlans/refusal-classifier-data,Review,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/agentlans/refusal-classifier-data
+alibayram/identity_finetune_magibu_melez,Review,Gated,mit,Unknown,Unknown,https://huggingface.co/datasets/alibayram/identity_finetune_magibu_melez
+allenai/c4,Review,Listed,odc-by,10B<n<100B,text,https://huggingface.co/datasets/allenai/c4
+almanach/halvest,Review,Listed,Unknown,n<1K,Unknown,https://huggingface.co/datasets/almanach/halvest
+baoanhtran/guanaco-llama2-200,Review,Listed,Unknown,n<1K,Unknown,https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200
+barendjl/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/barendjl/product-database
+bertin-project/mc4-sampling,Review,Listed,odc-by,n<1K,Unknown,https://huggingface.co/datasets/bertin-project/mc4-sampling
+bhavberi/Sexism-Prediction,Review,Listed,Unknown,10K<n<100K,Unknown,https://huggingface.co/datasets/bhavberi/Sexism-Prediction
+bobHe2099/bluesky,Review,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/bobHe2099/bluesky
+catherinearnett/morphscore,Review,Listed,cc-by-sa-4.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/catherinearnett/morphscore
+chagatai-htr/headhunter-kazakhstan-all-regions,Review,Listed,cc-by-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/chagatai-htr/headhunter-kazakhstan-all-regions
+chagatai-htr/headhunter-kazakhstan-all-regions-2026-2027,Review,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/chagatai-htr/headhunter-kazakhstan-all-regions-2026-2027
+chagatai-project/ocr,Review,Gated,Unknown,n<1K,"tabular, text",https://huggingface.co/datasets/chagatai-project/ocr
+chengshidehaimianti/CC-Cat,Review,Listed,odc-by,100M<n<1B,text,https://huggingface.co/datasets/chengshidehaimianti/CC-Cat
+cis-lmu/GlotCC-V1,Review,Listed,cc0-1.0,1B<n<10B,"tabular, text",https://huggingface.co/datasets/cis-lmu/GlotCC-V1
+clemsadand/small_mc4,Review,Listed,odc-by,n<1K,Unknown,https://huggingface.co/datasets/clemsadand/small_mc4
+d0rj/wordle,Review,Listed,cc-by-sa-4.0,1M<n<10M,text,https://huggingface.co/datasets/d0rj/wordle
+dARYNel/medQA-raft-dpo-data,Review,Listed,Unknown,10K<n<100K,"tabular, text",https://huggingface.co/datasets/dARYNel/medQA-raft-dpo-data
+dadodido/structured-intake-multilingual,Review,Listed,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/dadodido/structured-intake-multilingual
+devngho/culturax-mini-nonshuffled,Review,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/devngho/culturax-mini-nonshuffled
+dhyeye/product,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/dhyeye/product
+djstrong/oscar-small,Review,Listed,cc0-1.0,10M<n<100M,text,https://huggingface.co/datasets/djstrong/oscar-small
+eldad-akhaumere/hausa_2_eng_2,Review,Listed,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/eldad-akhaumere/hausa_2_eng_2
+farabi-lab/Bias-Detection-and-Mitigation,Review,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Bias-Detection-and-Mitigation
+farabi-lab/Content_Moderation_and_Safety_Kazakh_Context,Review,Gated,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/Content_Moderation_and_Safety_Kazakh_Context
+farabi-lab/Cultural-Quizzes,Review,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Cultural-Quizzes
+farabi-lab/Dialogue-Generation,Review,Gated,cc-by-nc-4.0,n<1K,text,https://huggingface.co/datasets/farabi-lab/Dialogue-Generation
+farabi-lab/Neutrality-on-Sensitive-Topics,Review,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Neutrality-on-Sensitive-Topics
+farabi-lab/summary,Review,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/summary
+fdemelo/ud-conll2017-aligned,Review,Listed,cc-by-nc-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/fdemelo/ud-conll2017-aligned
+fdemelo/vox-communis-parallel-g2p,Review,Listed,cc0-1.0,n<1K,Unknown,https://huggingface.co/datasets/fdemelo/vox-communis-parallel-g2p
+fdnai/foundation_v0.1,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/fdnai/foundation_v0.1
+fdnai/foundation_v0.2,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/fdnai/foundation_v0.2
+fortik11/Multilingual_dataset,Review,Listed,cc-by-4.0,Unknown,Unknown,https://huggingface.co/datasets/fortik11/Multilingual_dataset
+french-datasets/StephanAkkerman-frequency-words-2018,Review,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/french-datasets/StephanAkkerman-frequency-words-2018
+french-datasets/imvladikon-paranames,Review,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/french-datasets/imvladikon-paranames
+haoranxu/X-ALMA-Parallel-Data,Review,Listed,Unknown,100K<n<1M,text,https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data
+haoranxu/X-ALMA-Preference,Review,Listed,mit,100K<n<1M,text,https://huggingface.co/datasets/haoranxu/X-ALMA-Preference
+huawei-noah/entity_cs,Review,Listed,apache-2.0,100M<n<1B,text,https://huggingface.co/datasets/huawei-noah/entity_cs
+ifmain/text-moderation-02-multilingual,Review,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/ifmain/text-moderation-02-multilingual
+innadark/GlotCC-V1,Review,Listed,cc0-1.0,1B<n<10B,"tabular, text",https://huggingface.co/datasets/innadark/GlotCC-V1
+issai/Base_Transfer,Review,Gated,Unknown,100M<n<1B,"tabular, text",https://huggingface.co/datasets/issai/Base_Transfer
+issai/GSM8k_Kazakh_Russian,Review,Listed,mit,1K<n<10K,text,https://huggingface.co/datasets/issai/GSM8k_Kazakh_Russian
+issai/PolyMath_Kazakh,Review,Listed,Unknown,n<1K,text,https://huggingface.co/datasets/issai/PolyMath_Kazakh
+issai/SFT_Transfer,Review,Gated,Unknown,10M<n<100M,text,https://huggingface.co/datasets/issai/SFT_Transfer
+issai/defan_kazakh,Review,Listed,mit,1K<n<10K,text,https://huggingface.co/datasets/issai/defan_kazakh
+issai/foggen-data,Review,Listed,apache-2.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/issai/foggen-data
+issai/freshqa_kazakh,Review,Listed,Unknown,n<1K,"tabular, text",https://huggingface.co/datasets/issai/freshqa_kazakh
+jafarisbarov/TUMLU-mini,Review,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/jafarisbarov/TUMLU-mini
+jhu-clsp/megawika-2,Review,Listed,Unknown,10M<n<100M,Unknown,https://huggingface.co/datasets/jhu-clsp/megawika-2
+jobs-git/HPLT2.0_cleaned,Review,Listed,cc0-1.0,n>1T,Unknown,https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned
+jojo-ai-mst/Roleplay-Kazakh,Review,Listed,mit,1K<n<10K,text,https://huggingface.co/datasets/jojo-ai-mst/Roleplay-Kazakh
+jumelet/multiblimp,Review,Listed,cc-by-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/jumelet/multiblimp
+kseonec/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/kseonec/product-database
+kz-transformers/multidomain-kazakh-dataset,Review,Listed,apache-2.0,10M<n<100M,text,https://huggingface.co/datasets/kz-transformers/multidomain-kazakh-dataset
+legacy-datasets/mc4,Review,Listed,odc-by,n<1K,Unknown,https://huggingface.co/datasets/legacy-datasets/mc4
+lightblue/reranker_continuous_filt_max7_train,Review,Listed,apache-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/lightblue/reranker_continuous_filt_max7_train
+metunlp/sigturk2027sharedtask,Review,Gated,other,Unknown,Unknown,https://huggingface.co/datasets/metunlp/sigturk2027sharedtask
+nativemind/kene_multimodal_ethnic_languages,Review,Listed,mit,n<1K,Unknown,https://huggingface.co/datasets/nativemind/kene_multimodal_ethnic_languages
+nithishvenkat4/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/nithishvenkat4/product-database
+nthngdy/oscar-mini,Review,Listed,cc0-1.0,Unknown,Unknown,https://huggingface.co/datasets/nthngdy/oscar-mini
+nthngdy/oscar-small,Review,Listed,cc0-1.0,Unknown,Unknown,https://huggingface.co/datasets/nthngdy/oscar-small
+nur-dev/QThink-Task,Review,Gated,cc,100K<n<1M,text,https://huggingface.co/datasets/nur-dev/QThink-Task
+nur-dev/farabi-agent-safety-injection,Review,Gated,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/nur-dev/farabi-agent-safety-injection
+nur-dev/farabi-crosslingual-tool-argnorm,Review,Gated,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/nur-dev/farabi-crosslingual-tool-argnorm
+nur-dev/farabi-knowledge-base,Review,Gated,Unknown,Unknown,Unknown,https://huggingface.co/datasets/nur-dev/farabi-knowledge-base
+nur-dev/farabi-parallel-tool-call,Review,Gated,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/nur-dev/farabi-parallel-tool-call
+openfoodfacts/product-database,Review,Listed,"agpl-3.0, odbl",1M<n<10M,"tabular, text",https://huggingface.co/datasets/openfoodfacts/product-database
+pacscilab/VoxCommunis,Review,Listed,cc0-1.0,n<1K,Unknown,https://huggingface.co/datasets/pacscilab/VoxCommunis
+robvanderg/xSID,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/robvanderg/xSID
+rubricreward/mR3-Dataset-100K-EasyToHard,Review,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/rubricreward/mR3-Dataset-100K-EasyToHard
+saillab/alpaca-kazakh-cleaned,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/saillab/alpaca-kazakh-cleaned
+saillab/alpaca_kazakh_taco,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/saillab/alpaca_kazakh_taco
+saillab/taco-datasets,Review,Listed,Unknown,1M<n<10M,text,https://huggingface.co/datasets/saillab/taco-datasets
+saillab/testalpaca_sanskrit_taco,Review,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/saillab/testalpaca_sanskrit_taco
+salyamq/culturay-kk-v1,Review,Listed,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/salyamq/culturay-kk-v1
+sentence-transformers/parallel-sentences-opus-100,Review,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/sentence-transformers/parallel-sentences-opus-100
+statmt/cc100,Review,Listed,unknown,10M<n<100M,Unknown,https://huggingface.co/datasets/statmt/cc100
+stukenov/sozkz-gec-synthetic-gpt4o-v1,Review,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/stukenov/sozkz-gec-synthetic-gpt4o-v1
+styletts2-community/multilingual-pl-bert,Review,Listed,cc-by-4.0,10M<n<100M,text,https://huggingface.co/datasets/styletts2-community/multilingual-pl-bert
+swiss-ai/PersonaFactory,Review,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/swiss-ai/PersonaFactory
+syvai/multi-bfcl,Review,Gated,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/syvai/multi-bfcl
+uonlp/CulturaX,Review,Gated,Unknown,1B<n<10B,text,https://huggingface.co/datasets/uonlp/CulturaX
+vprlol/screenlate-dictionaries,Review,Listed,other,1K<n<10K,text,https://huggingface.co/datasets/vprlol/screenlate-dictionaries
+xu-song/cc100-samples,Review,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/xu-song/cc100-samples
+yeshpanovrustem/abai,Review,Listed,cc,n<1K,text,https://huggingface.co/datasets/yeshpanovrustem/abai
+yeshpanovrustem/kazper,Review,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/yeshpanovrustem/kazper
+yiyic/Turkic_train,Review,Listed,Unknown,1M<n<10M,text,https://huggingface.co/datasets/yiyic/Turkic_train
+zabr946/Chatbot-Url,Review,Listed,"cc-by-sa-3.0, gfdl",10M<n<100M,text,https://huggingface.co/datasets/zabr946/Chatbot-Url
+zait-ai/CIS-Weather-807,Review,Listed,cc-by-4.0,1M<n<10M,"tabular, text, geospatial",https://huggingface.co/datasets/zait-ai/CIS-Weather-807
+0x22almostEvil/tatoeba-mt-all-in-one,Task data,Listed,cc-by-2.0,1M<n<10M,text,https://huggingface.co/datasets/0x22almostEvil/tatoeba-mt-all-in-one
+Adilbai/kz-gov-complaints-data-kz-ru,Task data,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/Adilbai/kz-gov-complaints-data-kz-ru
+Adilbai/kz-rus-articles-comprehensive,Task data,Listed,cc-by-4.0,n<1K,"tabular, text",https://huggingface.co/datasets/Adilbai/kz-rus-articles-comprehensive
+AlmaznayaGroza/cyrillic-language-classification,Task data,Listed,mit,10K<n<100K,Unknown,https://huggingface.co/datasets/AlmaznayaGroza/cyrillic-language-classification
+Alumniiiith/wikiann,Task data,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/Alumniiiith/wikiann
+AmanMussa/kazakh-instruction-v2,Task data,Listed,mit,10K<n<100K,text,https://huggingface.co/datasets/AmanMussa/kazakh-instruction-v2
+Arailym-tleubayeva/sist-kazakh-corpus,Task data,Listed,apache-2.0,n<1K,"tabular, text",https://huggingface.co/datasets/Arailym-tleubayeva/sist-kazakh-corpus
+Arailym-tleubayeva/small_kazakh_corpus,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/Arailym-tleubayeva/small_kazakh_corpus
+BorisovMaksim/kk_ru_csw,Task data,Listed,apache-2.0,n<1K,text,https://huggingface.co/datasets/BorisovMaksim/kk_ru_csw
+DarkyMan/powerful-kazakh-dialogue,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/DarkyMan/powerful-kazakh-dialogue
+Darmm/darmm-sentiment-kk,Task data,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/Darmm/darmm-sentiment-kk
+Dauren-Nur/kaz_eng_parallel,Task data,Listed,Unknown,100K<n<1M,text,https://huggingface.co/datasets/Dauren-Nur/kaz_eng_parallel
+Dauren-Nur/kaz_rus_parallel_corpora_KAZNU,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/Dauren-Nur/kaz_rus_parallel_corpora_KAZNU
+Electrotubbie/classification_Turkic_languages,Task data,Listed,Unknown,100K<n<1M,text,https://huggingface.co/datasets/Electrotubbie/classification_Turkic_languages
+Electrotubbie/triplets_Turkic_languages,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/Electrotubbie/triplets_Turkic_languages
+Emulated-Inc/multilingual-knowledge-training-pool,Task data,Listed,cc-by-sa-4.0,1K<n<10K,text,https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool
+Eraly-ml/mental_health_counseling_conversations-kk,Task data,Listed,openrail,1K<n<10K,text,https://huggingface.co/datasets/Eraly-ml/mental_health_counseling_conversations-kk
+FrancophonIA/Deltacorpus_1.1,Task data,Listed,cc-by-sa-4.0,10M<n<100M,text,https://huggingface.co/datasets/FrancophonIA/Deltacorpus_1.1
+FrancophonIA/MEmoLon,Task data,Listed,cc-by-4.0,Unknown,Unknown,https://huggingface.co/datasets/FrancophonIA/MEmoLon
+Gulnur7/kazakh-lexical-complexity-classes,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/Gulnur7/kazakh-lexical-complexity-classes
+HPLT/DocHPLT,Task data,Listed,cc0-1.0,100M<n<1B,text,https://huggingface.co/datasets/HPLT/DocHPLT
+HPLT/OpenLID-v3,Task data,Listed,other,100M<n<1B,text,https://huggingface.co/datasets/HPLT/OpenLID-v3
+HYUKI5/MartinThoma__wili_2018,Task data,Listed,odbl,100K<n<1M,text,https://huggingface.co/datasets/HYUKI5/MartinThoma__wili_2018
+HYUKI5/unimelb-nlp__wikiann,Task data,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann
+Helsinki-NLP/OpenSubtitles2024-paragraphs-devtest,Task data,Gated,Unknown,1M<n<10M,"tabular, text",https://huggingface.co/datasets/Helsinki-NLP/OpenSubtitles2024-paragraphs-devtest
+Helsinki-NLP/kde4,Task data,Listed,unknown,100K<n<1M,Unknown,https://huggingface.co/datasets/Helsinki-NLP/kde4
+Helsinki-NLP/open_subtitles,Task data,Listed,unknown,10K<n<100K,Unknown,https://huggingface.co/datasets/Helsinki-NLP/open_subtitles
+Helsinki-NLP/opus-100,Task data,Listed,unknown,10M<n<100M,text,https://huggingface.co/datasets/Helsinki-NLP/opus-100
+Helsinki-NLP/opus_gnome,Task data,Listed,unknown,10K<n<100K,text,https://huggingface.co/datasets/Helsinki-NLP/opus_gnome
+Helsinki-NLP/opus_ubuntu,Task data,Listed,bsd-3-clause,10K<n<100K,text,https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu
+Helsinki-NLP/qed_amara,Task data,Listed,unknown,100K<n<1M,Unknown,https://huggingface.co/datasets/Helsinki-NLP/qed_amara
+Helsinki-NLP/tatoeba,Task data,Listed,cc-by-2.0,10K<n<100K,Unknown,https://huggingface.co/datasets/Helsinki-NLP/tatoeba
+Himanshu9636/Weblate-Translations,Task data,Listed,other,10M<n<100M,text,https://huggingface.co/datasets/Himanshu9636/Weblate-Translations
+ICTNLP/XBridge,Task data,Listed,apache-2.0,1M<n<10M,Unknown,https://huggingface.co/datasets/ICTNLP/XBridge
+ISSAI-data-contamination/GEMINI_Modality_Project_Datasets_Translations,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/ISSAI-data-contamination/GEMINI_Modality_Project_Datasets_Translations
+ISSAI-data-contamination/GPT-Narrations,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/ISSAI-data-contamination/GPT-Narrations
+ISSAI-data-contamination/GPT_Modality-Project-Datasets_Translations,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/ISSAI-data-contamination/GPT_Modality-Project-Datasets_Translations
+ISSAI-data-contamination/Gemini-Narrations,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/ISSAI-data-contamination/Gemini-Narrations
+IWSLT/ted_talks_iwslt,Task data,Listed,cc-by-nc-nd-4.0,1K<n<10K,Unknown,https://huggingface.co/datasets/IWSLT/ted_talks_iwslt
+Inoka-32/Bactrian-X,Task data,Listed,cc-by-nc-4.0,Unknown,Unknown,https://huggingface.co/datasets/Inoka-32/Bactrian-X
+InternationalQazaqLanguageSociety/English_Qazaq_Academic_Terminology_Glossary,Task data,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/InternationalQazaqLanguageSociety/English_Qazaq_Academic_Terminology_Glossary
+Jar-ai/1s-MOORE,Task data,Listed,apache-2.0,n>1T,Unknown,https://huggingface.co/datasets/Jar-ai/1s-MOORE
+Jar-ai/1s-MORE,Task data,Listed,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/Jar-ai/1s-MORE
+KoalaAI/Text-Moderation-Multilingual,Task data,Listed,apache-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/KoalaAI/Text-Moderation-Multilingual
+Kundyzka/KCSD,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/Kundyzka/KCSD
+Kundyzka/informatics_kaz,Task data,Listed,apache-2.0,1K<n<10K,"tabular, text",https://huggingface.co/datasets/Kundyzka/informatics_kaz
+Kyrmasch/sKQuAD,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/Kyrmasch/sKQuAD
+Lab03/wmt18,Task data,Listed,unknown,100M<n<1B,text,https://huggingface.co/datasets/Lab03/wmt18
+LangTech-MT/UnderRes-Spanish-MT,Task data,Gated,cc-by-sa-4.0,100M<n<1B,text,https://huggingface.co/datasets/LangTech-MT/UnderRes-Spanish-MT
+LatentAILabs/laya-indic-synthetic,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/LatentAILabs/laya-indic-synthetic
+MAximeSobrier/WiLI-2018-corrected,Task data,Listed,odbl,100K<n<1M,Unknown,https://huggingface.co/datasets/MAximeSobrier/WiLI-2018-corrected
+MBZUAI/Bactrian-X,Task data,Listed,cc-by-nc-4.0,Unknown,Unknown,https://huggingface.co/datasets/MBZUAI/Bactrian-X
+MadSensiro/MadHunter,Task data,Listed,other,1M<n<10M,Unknown,https://huggingface.co/datasets/MadSensiro/MadHunter
+MartinThoma/wili_2018,Task data,Listed,odbl,100K<n<1M,text,https://huggingface.co/datasets/MartinThoma/wili_2018
+MatterWaveAI/gok-multilingual-v1.1.0-22k,Task data,Listed,cc-by-nc-sa-4.0,10M<n<100M,Unknown,https://huggingface.co/datasets/MatterWaveAI/gok-multilingual-v1.1.0-22k
+NetherQuartz/minecraft-translations,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/NetherQuartz/minecraft-translations
+NiuTrans/LMT-60-sft-data,Task data,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/NiuTrans/LMT-60-sft-data
+R3iwan/entertainment-reviews-kazakh,Task data,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/R3iwan/entertainment-reviews-kazakh
+RakhatM/kazakh-text-to-sql,Task data,Listed,apache-2.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/RakhatM/kazakh-text-to-sql
+Reubencf/Adaption-multilingual-sentences,Task data,Listed,cc-by-2.0,1K<n<10K,text,https://huggingface.co/datasets/Reubencf/Adaption-multilingual-sentences
+Rustem-Kaimolla/kazakh-swear-words,Task data,Listed,mit,n<1K,text,https://huggingface.co/datasets/Rustem-Kaimolla/kazakh-swear-words
+SMH-DEV-AI/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54,Task data,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/SMH-DEV-AI/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54
+SagiAbd/KazLit-Parallel,Task data,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/SagiAbd/KazLit-Parallel
+Sanim09/kazakh-stem-mcq-2000,Task data,Listed,cc-by-4.0,1K<n<10K,"tabular, text",https://huggingface.co/datasets/Sanim09/kazakh-stem-mcq-2000
+Schtumpfnagel/tenegram-daily-ten,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten
+Schtumpfnagel/tenegram-multilingual-ui,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui
+SevenAIGmbH/tatoeba_mt_parquet,Task data,Listed,cc-by-2.0,1M<n<10M,text,https://huggingface.co/datasets/SevenAIGmbH/tatoeba_mt_parquet
+Stevenjisu/opus-100,Task data,Listed,unknown,10M<n<100M,text,https://huggingface.co/datasets/Stevenjisu/opus-100
+Svngoku/xP3x-Kongo,Task data,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/Svngoku/xP3x-Kongo
+Tamazight-NLP/Weblate-Translations,Task data,Listed,other,10M<n<100M,text,https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations
+TilQazyna/KazToolCall-30k,Task data,Gated,apache-2.0,10K<n<100K,Unknown,https://huggingface.co/datasets/TilQazyna/KazToolCall-30k
+TilQazyna/Til-Classification,Task data,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/Til-Classification
+TilQazyna/Til-Instruct,Task data,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/TilQazyna/Til-Instruct
+TilQazyna/Til-Parallel-KK,Task data,Gated,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/TilQazyna/Til-Parallel-KK
+TilQazyna/Til-Web-Raw-KK-v1,Task data,Gated,other,Unknown,text,https://huggingface.co/datasets/TilQazyna/Til-Web-Raw-KK-v1
+TilQazyna/kaz-morphology-sample,Task data,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/kaz-morphology-sample
+TilQazyna/kaz-pos-corpus,Task data,Gated,apache-2.0,n<1K,text,https://huggingface.co/datasets/TilQazyna/kaz-pos-corpus
+TilQazyna/kaz-ptsf-samples,Task data,Gated,apache-2.0,n<1K,Unknown,https://huggingface.co/datasets/TilQazyna/kaz-ptsf-samples
+TilQazyna/kazakh-morpheme-segmentation,Task data,Gated,gpl-3.0,10K<n<100K,text,https://huggingface.co/datasets/TilQazyna/kazakh-morpheme-segmentation
+TilQazyna/kazakh-morpho-1200-sentences,Task data,Gated,apache-2.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/TilQazyna/kazakh-morpho-1200-sentences
+TilQazyna/kazakh-morpho-corpus,Task data,Gated,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/TilQazyna/kazakh-morpho-corpus
+TilQazyna/kazakh-term-domains,Task data,Gated,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/TilQazyna/kazakh-term-domains
+TilQazyna/kazakh-term-origin,Task data,Gated,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/TilQazyna/kazakh-term-origin
+TilQazyna/kazakh-text-classification,Task data,Gated,apache-2.0,1M<n<10M,Unknown,https://huggingface.co/datasets/TilQazyna/kazakh-text-classification
+TilQazyna/til-instruct-mix-v1,Task data,Gated,apache-2.0,100K<n<1M,text,https://huggingface.co/datasets/TilQazyna/til-instruct-mix-v1
+TilQazyna/til-kk-sentiment-v1,Task data,Gated,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/TilQazyna/til-kk-sentiment-v1
+Tohirju/Kazakh_SFT_ChatML,Task data,Gated,other,100K<n<1M,text,https://huggingface.co/datasets/Tohirju/Kazakh_SFT_ChatML
+Tox1can/wikiann,Task data,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/Tox1can/wikiann
+WatsonNT/wmt19,Task data,Listed,unknown,100M<n<1B,text,https://huggingface.co/datasets/WatsonNT/wmt19
+YHAA/wmt18,Task data,Listed,unknown,100M<n<1B,text,https://huggingface.co/datasets/YHAA/wmt18
+Yerassyl88/kazakh-ai-detect,Task data,Listed,mit,10K<n<100K,text,https://huggingface.co/datasets/Yerassyl88/kazakh-ai-detect
+abdoelsayed/reranking-datasets,Task data,Listed,apache-2.0,10M<n<100M,Unknown,https://huggingface.co/datasets/abdoelsayed/reranking-datasets
+abdoelsayed/reranking-datasets-light,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/abdoelsayed/reranking-datasets-light
+agentlans/allenai-WildChat,Task data,Listed,odc-by,1M<n<10M,text,https://huggingface.co/datasets/agentlans/allenai-WildChat
+agentlans/lightblue-tagengo-gpt4,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/agentlans/lightblue-tagengo-gpt4
+agentlans/multilingual-chat-refusal,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/agentlans/multilingual-chat-refusal
+agentlans/personal-information-prompts,Task data,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/agentlans/personal-information-prompts
+agentlans/universal-dependencies-parses,Task data,Listed,cc-by-sa-4.0,1M<n<10M,text,https://huggingface.co/datasets/agentlans/universal-dependencies-parses
+ahelk/ccaligned_multilingual,Task data,Listed,unknown,n<1K,Unknown,https://huggingface.co/datasets/ahelk/ccaligned_multilingual
+ajnasiou/aina-kk,Task data,Listed,other,10K<n<100K,"tabular, text",https://huggingface.co/datasets/ajnasiou/aina-kk
+alamios/OpenSubtitles-v2024,Task data,Listed,unknown,Unknown,Unknown,https://huggingface.co/datasets/alamios/OpenSubtitles-v2024
+albertvillanova/universal_dependencies,Task data,Listed,unknown,1K<n<10K,Unknown,https://huggingface.co/datasets/albertvillanova/universal_dependencies
+alexandrainst/multi-wiki-qa,Task data,Listed,cc-by-nc-sa-4.0,1M<n<10M,text,https://huggingface.co/datasets/alexandrainst/multi-wiki-qa
+alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-2-v1,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-2-v1
+alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-3-v1,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-3-v1
+alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-v1,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-m1-v1
+alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-mprob-v1,Task data,Listed,cc-by-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/alphazhan/sauatai-ertegiler-kz-misspellings-kk-s170-len60-n6-mprob-v1
+anotona-music/music-theory-terms-100-languages,Task data,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/anotona-music/music-theory-terms-100-languages
+averoo/sumi,Task data,Listed,cc-by-4.0,n<1K,text,https://huggingface.co/datasets/averoo/sumi
+ayymen/Pontoon-Translations,Task data,Listed,mpl-2.0,1M<n<10M,text,https://huggingface.co/datasets/ayymen/Pontoon-Translations
+ayymen/Weblate-Translations,Task data,Listed,other,10M<n<100M,text,https://huggingface.co/datasets/ayymen/Weblate-Translations
+azack2004/open_subtitles,Task data,Listed,unknown,10K<n<100K,Unknown,https://huggingface.co/datasets/azack2004/open_subtitles
+bashkorttele/trilingual-parallel-phrasebooks-bgpu,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/bashkorttele/trilingual-parallel-phrasebooks-bgpu
+bltlab/ParaNames,Task data,Listed,mit,100M<n<1B,text,https://huggingface.co/datasets/bltlab/ParaNames
+bltlab/open-ner-core-types,Task data,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/bltlab/open-ner-core-types
+bltlab/open-ner-standardized,Task data,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/bltlab/open-ner-standardized
+bysismo/2k3n1d-Temel-cumle-analizi-284k,Task data,Listed,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/bysismo/2k3n1d-Temel-cumle-analizi-284k
+bysismo/Temel-cumle-analizi-2.7M-instruction,Task data,Listed,cc-by-nc-4.0,1M<n<10M,text,https://huggingface.co/datasets/bysismo/Temel-cumle-analizi-2.7M-instruction
+bysismo/Turkish-instruction-3m_Soru_Cevap,Task data,Listed,cc-by-nc-4.0,1M<n<10M,text,https://huggingface.co/datasets/bysismo/Turkish-instruction-3m_Soru_Cevap
+bysismo/Turkish_5N1K_Tabanli_Sentetik_Veri_Seti_TR-Structured_Synthetic_Dataset,Task data,Listed,cc-by-nc-4.0,100K<n<1M,Unknown,https://huggingface.co/datasets/bysismo/Turkish_5N1K_Tabanli_Sentetik_Veri_Seti_TR-Structured_Synthetic_Dataset
+caro-holt/MultiQ,Task data,Listed,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/caro-holt/MultiQ
+chagatai-project/Eric_Schluessel,Task data,Gated,Unknown,1K<n<10K,Unknown,https://huggingface.co/datasets/chagatai-project/Eric_Schluessel
+cometadata/ror-matching-train-validation-test,Task data,Listed,cc0-1.0,10K<n<100K,text,https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test
+community-datasets/udhr,Task data,Listed,unknown,n<1K,Unknown,https://huggingface.co/datasets/community-datasets/udhr
+cyanic-selkie/wikianc,Task data,Listed,cc-by-sa-4.0,100M<n<1B,"tabular, text",https://huggingface.co/datasets/cyanic-selkie/wikianc
+dappyx/QazSyntQAD,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/dappyx/QazSyntQAD
+davidstap/NTREX,Task data,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/davidstap/NTREX
+davidstap/ted_talks,Task data,Listed,cc-by-nc-nd-4.0,Unknown,Unknown,https://huggingface.co/datasets/davidstap/ted_talks
+deepghs/cc100_char_freq,Task data,Listed,other,100K<n<1M,"tabular, text",https://huggingface.co/datasets/deepghs/cc100_char_freq
+dimakarp1996/YaTURK-7lang,Task data,Listed,Unknown,1M<n<10M,"tabular, text",https://huggingface.co/datasets/dimakarp1996/YaTURK-7lang
+ds123DDD/opus-100,Task data,Listed,unknown,10M<n<100M,text,https://huggingface.co/datasets/ds123DDD/opus-100
+enguard/multi-lingual-prompt-moderation,Task data,Listed,apache-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/enguard/multi-lingual-prompt-moderation
+facebook/bouquet,Task data,Gated,cc-by-4.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/facebook/bouquet
+farabi-lab/AI-Ethical-Development-Kazakh-Focused,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/AI-Ethical-Development-Kazakh-Focused
+farabi-lab/Argument_Schema_Mapping_Typing,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Argument_Schema_Mapping_Typing
+farabi-lab/Code_switching,Task data,Gated,cc-by-nc-4.0,n<1K,text,https://huggingface.co/datasets/farabi-lab/Code_switching
+farabi-lab/Common-Sense-Reasoning,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Common-Sense-Reasoning
+farabi-lab/Content-Moderation-and-Safety,Task data,Gated,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/Content-Moderation-and-Safety
+farabi-lab/Conversion-of-Fomality-and-Style,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Conversion-of-Fomality-and-Style
+farabi-lab/Exception_Failure_Handling,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Exception_Failure_Handling
+farabi-lab/Final_Answer_Synthesis_with_Provenance,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Final_Answer_Synthesis_with_Provenance
+farabi-lab/Grammar-Correction,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Grammar-Correction
+farabi-lab/Identification-of-paraphrasing,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Identification-of-paraphrasing
+farabi-lab/Idiomatic-Expressions,Task data,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Idiomatic-Expressions
+farabi-lab/KZ-PSF-2-5-3-Dataset-final-gold,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/KZ-PSF-2-5-3-Dataset-final-gold
+farabi-lab/KZ-RAG-DAtaset-15k-Humanitarian-Sciences,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/KZ-RAG-DAtaset-15k-Humanitarian-Sciences
+farabi-lab/KZ-RAG-Dataset-15k-Natural-Sciences,Task data,Gated,mit,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/KZ-RAG-Dataset-15k-Natural-Sciences
+farabi-lab/KZ-RAG-single-docs-final-gold,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/KZ-RAG-single-docs-final-gold
+farabi-lab/Maintainng-Context-in_Dialogue,Task data,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Maintainng-Context-in_Dialogue
+farabi-lab/Multilingual_Locale_Fidelity,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Multilingual_Locale_Fidelity
+farabi-lab/Orthography-and-Spelling,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Orthography-and-Spelling
+farabi-lab/Problem-Solving-Insights-Based-on-Kazakh-Traditions,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Problem-Solving-Insights-Based-on-Kazakh-Traditions
+farabi-lab/Proverbs,Task data,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Proverbs
+farabi-lab/RAG_Planning_Multi_Step_Composition,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/RAG_Planning_Multi_Step_Composition
+farabi-lab/Reading-with-Comprehension,Task data,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Reading-with-Comprehension
+farabi-lab/State_Session_Context_Passing,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/State_Session_Context_Passing
+farabi-lab/Story-Generation,Task data,Gated,mit,n<1K,text,https://huggingface.co/datasets/farabi-lab/Story-Generation
+farabi-lab/Summarization-and-Insight-Extraction,Task data,Gated,mit,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/Summarization-and-Insight-Extraction
+farabi-lab/Text_classification_by_subject_area,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Text_classification_by_subject_area
+farabi-lab/Tool_Awareness_and_Abstention,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Tool_Awareness_and_Abstention
+farabi-lab/Tool_Output_Interpretation_Normalization,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Tool_Output_Interpretation_Normalization
+farabi-lab/Tool_Selection_Disambiguation,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Tool_Selection_Disambiguation
+farabi-lab/Topic-Identification,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Topic-Identification
+farabi-lab/Translation,Task data,Gated,cc-by-nc-4.0,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/Translation
+farabi-lab/Understanding_Dialect_Text,Task data,Gated,cc-by-nc-4.0,n<1K,text,https://huggingface.co/datasets/farabi-lab/Understanding_Dialect_Text
+farabi-lab/multi_step_reasoning_kazakh_context,Task data,Gated,mit,10K<n<100K,text,https://huggingface.co/datasets/farabi-lab/multi_step_reasoning_kazakh_context
+farabi-lab/user-feedback-dpo,Task data,Gated,Unknown,1K<n<10K,text,https://huggingface.co/datasets/farabi-lab/user-feedback-dpo
+freococo/quran_multilingual_parallel,Task data,Listed,mit,1K<n<10K,"tabular, text",https://huggingface.co/datasets/freococo/quran_multilingual_parallel
+gsarti/wmt_vat,Task data,Listed,unknown,Unknown,Unknown,https://huggingface.co/datasets/gsarti/wmt_vat
+hasankursun/multilingual-safety-classification-dataset,Task data,Listed,cc-by-nc-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/hasankursun/multilingual-safety-classification-dataset
+hfxunlp/opus-100,Task data,Gated,unknown,10M<n<100M,text,https://huggingface.co/datasets/hfxunlp/opus-100
+hltcoe/megawika,Task data,Listed,cc-by-sa-4.0,10M<n<100M,Unknown,https://huggingface.co/datasets/hltcoe/megawika
+ifmain/comment-translation-01,Task data,Listed,apache-2.0,1M<n<10M,text,https://huggingface.co/datasets/ifmain/comment-translation-01
+issai/ARC_Kazakh_Russian,Task data,Listed,cc-by-sa-4.0,1K<n<10K,text,https://huggingface.co/datasets/issai/ARC_Kazakh_Russian
+issai/GPQA_Kazakh_Russian,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/issai/GPQA_Kazakh_Russian
+issai/KazCulture,Task data,Gated,cc-by-4.0,10K<n<100K,text,https://huggingface.co/datasets/issai/KazCulture
+issai/kaznerd,Task data,Gated,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/issai/kaznerd
+issai/kazparc,Task data,Gated,Unknown,10M<n<100M,text,https://huggingface.co/datasets/issai/kazparc
+issai/kazqad,Task data,Gated,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/issai/kazqad
+issai/kazsandra,Task data,Gated,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/issai/kazsandra
+kareenamehta/ccnews,Task data,Listed,Unknown,100M<n<1B,text,https://huggingface.co/datasets/kareenamehta/ccnews
+kopan/docfullstructure_dataset,Task data,Listed,apache-2.0,n<1K,document,https://huggingface.co/datasets/kopan/docfullstructure_dataset
+kurumikz/Question-Answering_Kazakh,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/kurumikz/Question-Answering_Kazakh
+kurumikz/Zerde-QA-50K,Task data,Listed,odc-by,10K<n<100K,text,https://huggingface.co/datasets/kurumikz/Zerde-QA-50K
+kurumikz/Zerde-QA-Wiki-20K,Task data,Listed,odc-by,10K<n<100K,text,https://huggingface.co/datasets/kurumikz/Zerde-QA-Wiki-20K
+kurumikz/kaz-news-corpus,Task data,Listed,odc-by,10K<n<100K,text,https://huggingface.co/datasets/kurumikz/kaz-news-corpus
+kurumikz/kazakhstan_legal_corpus,Task data,Listed,odc-by,10K<n<100K,Unknown,https://huggingface.co/datasets/kurumikz/kazakhstan_legal_corpus
+liaizhan/kazakh-body-wellbeing-lexicon,Task data,Listed,cc-by-4.0,1K<n<10K,text,https://huggingface.co/datasets/liaizhan/kazakh-body-wellbeing-lexicon
+liboaccn/nmt-parallel-corpus,Task data,Gated,cc-by-nc-4.0,10B<n<100B,text,https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus
+liminovna/KazRusCSW-G-T,Task data,Gated,Unknown,1K<n<10K,text,https://huggingface.co/datasets/liminovna/KazRusCSW-G-T
+lotdpbc/word-orb-vocabulary,Task data,Listed,cc-by-nc-sa-4.0,100K<n<1M,"tabular, text",https://huggingface.co/datasets/lotdpbc/word-orb-vocabulary
+lzrpw/toki-pona-mt-noncommercial,Task data,Listed,cc-by-nc-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/lzrpw/toki-pona-mt-noncommercial
+mahbubhimel/MathMist,Task data,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/mahbubhimel/MathMist
+mangi-llm/kazakh-customer-support-qa,Task data,Listed,cc-by-4.0,n<1K,text,https://huggingface.co/datasets/mangi-llm/kazakh-customer-support-qa
+med-alex/qa_mt_en_to_kaz,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/med-alex/qa_mt_en_to_kaz
+med-alex/qa_mt_ru_to_kaz,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/med-alex/qa_mt_ru_to_kaz
+med-alex/qa_mt_tr_to_kaz,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/med-alex/qa_mt_tr_to_kaz
+michal-tichy/CHALIS,Task data,Listed,cc-by-nc-4.0,n<1K,text,https://huggingface.co/datasets/michal-tichy/CHALIS
+microsoft/ms_terms,Task data,Listed,ms-pl,10K<n<100K,Unknown,https://huggingface.co/datasets/microsoft/ms_terms
+nKa1i/kazakh-ai-detect,Task data,Listed,mit,10K<n<100K,text,https://huggingface.co/datasets/nKa1i/kazakh-ai-detect
+naadgob/kaznlp-weights,Task data,Listed,apache-2.0,Unknown,Unknown,https://huggingface.co/datasets/naadgob/kaznlp-weights
+neurlang/ipa-lexicon-4v0-7M,Task data,Listed,other,1M<n<10M,"tabular, text",https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M
+neurlang/phonetic,Task data,Listed,cc,1M<n<10M,Unknown,https://huggingface.co/datasets/neurlang/phonetic
+nickoo004/queryshield-multilingual,Task data,Listed,mit,10K<n<100K,Unknown,https://huggingface.co/datasets/nickoo004/queryshield-multilingual
+nltk-data-hub/stopwords,Task data,Listed,other,10K<n<100K,text,https://huggingface.co/datasets/nltk-data-hub/stopwords
+nur-dev/qa-dpo-substring,Task data,Gated,mit,10K<n<100K,text,https://huggingface.co/datasets/nur-dev/qa-dpo-substring
+nurkhan5l/kazakh-ift,Task data,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/nurkhan5l/kazakh-ift
+nyuuzyou/emirsaba,Task data,Listed,cc0-1.0,1M<n<10M,text,https://huggingface.co/datasets/nyuuzyou/emirsaba
+nyuuzyou/engime,Task data,Listed,cc0-1.0,1M<n<10M,text,https://huggingface.co/datasets/nyuuzyou/engime
+okak67692281488/kazakhstan-facts,Task data,Listed,cc-by-4.0,n<1K,text,https://huggingface.co/datasets/okak67692281488/kazakhstan-facts
+olzhasAl/adilet-legal-qa-kz,Task data,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/olzhasAl/adilet-legal-qa-kz
+open-index/open-wikipedia-markdown,Task data,Listed,cc-by-sa-4.0,10M<n<100M,Unknown,https://huggingface.co/datasets/open-index/open-wikipedia-markdown
+peterkirby/mymirmdatasets,Task data,Listed,other,10M<n<100M,"tabular, text",https://huggingface.co/datasets/peterkirby/mymirmdatasets
+polyglot-tagger/finetranslations-filtered,Task data,Listed,cc-by-3.0,1M<n<10M,text,https://huggingface.co/datasets/polyglot-tagger/finetranslations-filtered
+polyglot-tagger/tatoeba-filtered,Task data,Listed,Unknown,1M<n<10M,text,https://huggingface.co/datasets/polyglot-tagger/tatoeba-filtered
+puschinka/Gugager,Task data,Listed,cc-by-nc-4.0,10K<n<100K,text,https://huggingface.co/datasets/puschinka/Gugager
+raimbekovm/astana-real-estate,Task data,Listed,cc-by-4.0,10K<n<100K,Unknown,https://huggingface.co/datasets/raimbekovm/astana-real-estate
+raphaelmerx/openwho,Task data,Gated,cc-by-nc-4.0,10K<n<100K,"tabular, text",https://huggingface.co/datasets/raphaelmerx/openwho
+rayonlabs/wildchat-filtered,Task data,Listed,odc-by,1M<n<10M,text,https://huggingface.co/datasets/rayonlabs/wildchat-filtered
+rruslan1/kk-ru-nllb-synthetic,Task data,Listed,Unknown,1M<n<10M,text,https://huggingface.co/datasets/rruslan1/kk-ru-nllb-synthetic
+sajida12/wikiann,Task data,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/sajida12/wikiann
+salyamq/kazspam-v1,Task data,Listed,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/salyamq/kazspam-v1
+shayekh/kaz-culture-qa-15k,Task data,Listed,Unknown,10K<n<100K,text,https://huggingface.co/datasets/shayekh/kaz-culture-qa-15k
+shayekh/kazakh-news-summarization-20k-adapted,Task data,Listed,Unknown,10K<n<100K,"tabular, text",https://huggingface.co/datasets/shayekh/kazakh-news-summarization-20k-adapted
+slone/nllb-200-10M-sample,Task data,Listed,odc-by,1M<n<10M,"tabular, text",https://huggingface.co/datasets/slone/nllb-200-10M-sample
+stanford-oval/ccnews,Task data,Listed,Unknown,100M<n<1B,text,https://huggingface.co/datasets/stanford-oval/ccnews
+stukenov/ekitil-parallel-kkru-v2,Task data,Gated,mit,1M<n<10M,text,https://huggingface.co/datasets/stukenov/ekitil-parallel-kkru-v2
+stukenov/sozkz-corpus-clean-enkk-fineweb-edu-v1,Task data,Gated,cc-by-4.0,10M<n<100M,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-enkk-fineweb-edu-v1
+stukenov/sozkz-corpus-instruct-kk-alpaca-qwen35-v1,Task data,Gated,mit,1K<n<10K,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-instruct-kk-alpaca-qwen35-v1
+stukenov/sozkz-corpus-raw-kk-gazeta-v1,Task data,Gated,apache-2.0,10K<n<100K,text,https://huggingface.co/datasets/stukenov/sozkz-corpus-raw-kk-gazeta-v1
+sultanbi/snli-kazakh,Task data,Listed,cc-by-sa-4.0,100K<n<1M,text,https://huggingface.co/datasets/sultanbi/snli-kazakh
+sultanbi/stsb-kazakh,Task data,Listed,Unknown,1K<n<10K,text,https://huggingface.co/datasets/sultanbi/stsb-kazakh
+tatiana-merz/cyrillic_turkic_langs,Task data,Listed,cc,10K<n<100K,text,https://huggingface.co/datasets/tatiana-merz/cyrillic_turkic_langs
+tner/wikiann,Task data,Listed,Unknown,Unknown,Unknown,https://huggingface.co/datasets/tner/wikiann
+tum-nlp/PluraMath,Task data,Listed,apache-2.0,1K<n<10K,text,https://huggingface.co/datasets/tum-nlp/PluraMath
+turkic-interlingua/turkic_xwmt,Task data,Listed,mit,n<1K,Unknown,https://huggingface.co/datasets/turkic-interlingua/turkic_xwmt
+unimelb-nlp/wikiann,Task data,Listed,unknown,1M<n<10M,text,https://huggingface.co/datasets/unimelb-nlp/wikiann
+unimorph/universal_morphologies,Task data,Listed,cc-by-sa-3.0,10K<n<100K,Unknown,https://huggingface.co/datasets/unimorph/universal_morphologies
+vansh62/nllb-200-10M-sample,Task data,Listed,odc-by,1M<n<10M,"tabular, text",https://huggingface.co/datasets/vansh62/nllb-200-10M-sample
+vpermilp/nllb-200-1.3B-rust,Task data,Listed,cc-by-nc-4.0,Unknown,Unknown,https://huggingface.co/datasets/vpermilp/nllb-200-1.3B-rust
+vpermilp/nllb-200-distilled-600M-rust,Task data,Listed,cc-by-nc-4.0,100K<n<1M,Unknown,https://huggingface.co/datasets/vpermilp/nllb-200-distilled-600M-rust
+wecover/OPUS,Task data,Listed,Unknown,10M<n<100M,text,https://huggingface.co/datasets/wecover/OPUS
+whoisjones/fiNERweb,Task data,Listed,mit,1M<n<10M,text,https://huggingface.co/datasets/whoisjones/fiNERweb
+wmt/wmt18,Task data,Listed,unknown,100M<n<1B,text,https://huggingface.co/datasets/wmt/wmt18
+wmt/wmt19,Task data,Listed,unknown,100M<n<1B,text,https://huggingface.co/datasets/wmt/wmt19
+xezpeleta/ccmatrix,Task data,Listed,unknown,100M<n<1B,Unknown,https://huggingface.co/datasets/xezpeleta/ccmatrix
+yeshpanovrustem/100k_movie_reviews_from_kz,Task data,Gated,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/yeshpanovrustem/100k_movie_reviews_from_kz
+yeshpanovrustem/kaznerd,Task data,Listed,cc-by-4.0,100K<n<1M,text,https://huggingface.co/datasets/yeshpanovrustem/kaznerd
+yeshpanovrustem/kazparov,Task data,Gated,Unknown,10K<n<100K,text,https://huggingface.co/datasets/yeshpanovrustem/kazparov
+yhavinga/ccmatrix,Task data,Listed,unknown,Unknown,Unknown,https://huggingface.co/datasets/yhavinga/ccmatrix
+ymoslem/Tatoeba-Translations,Task data,Listed,cc-by-2.0,1M<n<10M,"tabular, text",https://huggingface.co/datasets/ymoslem/Tatoeba-Translations
+yoh/modular-sentence-encoders-paraphrase,Task data,Listed,cc-by-nc-4.0,100K<n<1M,text,https://huggingface.co/datasets/yoh/modular-sentence-encoders-paraphrase

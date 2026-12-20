@@ -1,0 +1,72 @@
+﻿Repository,Triage,README HTTP,License tag,Kazakh marker in card,Evidence or next check,Card
+1xCodeteam/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/1xCodeteam/wikipedia
+Abzalbek89/corpus_clean,Sampled,200,apache-2.0,Found,"1,502,583 training texts. OSCAR and news overlap risk with SozKZ.",https://huggingface.co/datasets/Abzalbek89/corpus_clean
+Abzalbek89/corpus_clean_tokenized,Derivative,200,apache-2.0,Found,Same parent as corpus_clean. Do not add.,https://huggingface.co/datasets/Abzalbek89/corpus_clean_tokenized
+AiHazz/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/AiHazz/wikipedia
+AiHazz/wikipedia2,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/AiHazz/wikipedia2
+AspectRS/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/AspectRS/wikipedia
+Dragnoz/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Dragnoz/wikipedia
+Edytas/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Edytas/wikipedia
+GGUFGuy/wikipedia-viewer,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/GGUFGuy/wikipedia-viewer
+Gockph/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Gockph/wikipedia
+KoryD207/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/KoryD207/wikipedia
+Monarch700/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Monarch700/wikipedia
+NeuML/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/NeuML/wikipedia
+PiotrSty/kazakh-open-corpus,Sampled,200,other,Found,"Train only 669,367,102 HIP-kazakh-64k tokens. Mixed licenses. Check Wikipedia and legal overlap.",https://huggingface.co/datasets/PiotrSty/kazakh-open-corpus
+PrinceZaman/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/PrinceZaman/wikipedia
+Rajface345/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Rajface345/wikipedia
+Sadatsami/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/Sadatsami/wikipedia
+TilQazyna/Til-Corpus,Access pending,401,apache-2.0,Unknown,Verify Kazakh fraction and shared upstream sources.,https://huggingface.co/datasets/TilQazyna/Til-Corpus
+TilQazyna/Til-Corpus-exp078,Access pending,401,cc-by-4.0,Unknown,Verify Kazakh fraction and shared upstream sources.,https://huggingface.co/datasets/TilQazyna/Til-Corpus-exp078
+TilQazyna/kazakh-web-corpus-news,Access pending,401,apache-2.0,Unknown,Verify Kazakh fraction and shared upstream sources.,https://huggingface.co/datasets/TilQazyna/kazakh-web-corpus-news
+TilQazyna/kazakh-web-corpus-psf,Access pending,401,apache-2.0,Unknown,Verify Kazakh fraction and shared upstream sources.,https://huggingface.co/datasets/TilQazyna/kazakh-web-corpus-psf
+akahana/wikipedia-full,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/akahana/wikipedia-full
+akpsahan/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/akpsahan/wikipedia
+aloginfile/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/aloginfile/wikipedia
+amandyk/kazakh_wiki_articles,Wikimedia review,200,afl-3.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/amandyk/kazakh_wiki_articles
+anisafifi/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/anisafifi/wikipedia
+bgub/wikipedia-mds,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/bgub/wikipedia-mds
+biggraph-ai/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/biggraph-ai/wikipedia
+chris951027/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/chris951027/wikipedia
+d0rj/SNeG-data-1.0,Priority,200,odc-by,Found,"Filtered kaz subset 346,029 records and 487,209,802 Gemma 4 tokens. Exclude unfiltered copy.",https://huggingface.co/datasets/d0rj/SNeG-data-1.0
+erenyeager-1/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/erenyeager-1/wikipedia
+ffatty/plaintext-wikipedia-full-kazakh,Wikimedia review,200,cc-by-sa-4.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-kazakh
+graelo/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/graelo/wikipedia
+jessteru/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/jessteru/wikipedia
+khulnasoft/banglawiki,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/khulnasoft/banglawiki
+knightcy/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/knightcy/wikipedia
+krist67/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/krist67/wikipedia
+kurumikz/Cleaned-Kazakh-Wikipedia,Sampled,200,odc-by,Found,"228,810 articles. Compare with canonical Wikipedia dump.",https://huggingface.co/datasets/kurumikz/Cleaned-Kazakh-Wikipedia
+kurumikz/Kazakh_news_corpus,Hold,200,cc-by-nc-4.0,Found,Noncommercial license tag. Check publisher rights.,https://huggingface.co/datasets/kurumikz/Kazakh_news_corpus
+kurumikz/telegram-corpus-russian-kazakh,Hold,200,cc-by-nc-sa-4.0,Found,Mixed language and personal data review required.,https://huggingface.co/datasets/kurumikz/telegram-corpus-russian-kazakh
+legacy-datasets/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/legacy-datasets/wikipedia
+leonflux/FLX-wikipedia-rev-AUDITED-int,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/leonflux/FLX-wikipedia-rev-AUDITED-int
+lewoniewski/wikipedia-citation-index,Wikimedia review,200,apache-2.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/lewoniewski/wikipedia-citation-index
+lewoniewski/wikipedia_quality_wikirank,Wikimedia review,200,apache-2.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/lewoniewski/wikipedia_quality_wikirank
+livinNector/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/livinNector/wikipedia
+milord-x/KazNU-OCR-Layout-dataset,Hold,200,mit,Found,Verify OCR text availability and rights.,https://huggingface.co/datasets/milord-x/KazNU-OCR-Layout-dataset
+mq3/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/mq3/wikipedia
+mrdavidalv/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/mrdavidalv/wikipedia
+neppord/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/neppord/wikipedia
+obadakr/commonswire,Small,200,other,Found,8 Kazakh articles. Check attribution.,https://huggingface.co/datasets/obadakr/commonswire
+olm/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/olm/wikipedia
+omarkamali/wikipedia-monthly,Wikimedia review,200,cc-by-sa-4.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/omarkamali/wikipedia-monthly
+openskyml/wikipedia,Wikimedia review,401,"cc-by-sa-3.0, gfdl",Unknown,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/openskyml/wikipedia
+oscar-corpus/OSCAR-2109,Access pending,401,cc0-1.0,Unknown,OSCAR family already represented in SozKZ.,https://huggingface.co/datasets/oscar-corpus/OSCAR-2109
+oscar-corpus/OSCAR-2201,Access pending,401,cc0-1.0,Unknown,OSCAR family already represented in SozKZ.,https://huggingface.co/datasets/oscar-corpus/OSCAR-2201
+oscar-corpus/oscar,Access pending,401,cc0-1.0,Unknown,OSCAR family already represented in SozKZ.,https://huggingface.co/datasets/oscar-corpus/oscar
+pkupie/mc2_corpus,Access pending,401,cc0-1.0,Unknown,Verify script and Kazakh partition.,https://huggingface.co/datasets/pkupie/mc2_corpus
+polyglot-tagger/wikipedia-language-snippets-filtered,Wikimedia review,200,cc-by-sa-3.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/polyglot-tagger/wikipedia-language-snippets-filtered
+rancper/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/rancper/wikipedia
+recursal/SuperWikiNEXT-32B,Wikimedia review,200,cc-by-sa-3.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/recursal/SuperWikiNEXT-32B
+reyoung/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/reyoung/wikipedia
+sssOrganization/wikipedia,Wikimedia review,200,"cc-by-sa-3.0, gfdl",Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/sssOrganization/wikipedia
+stukenov/sozkz-corpus-balanced-kk-gpt2-v1,SozKZ,401,apache-2.0,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-balanced-kk-gpt2-v1
+stukenov/sozkz-corpus-clean-kk-pretrain-v2,SozKZ,401,apache-2.0,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-kk-pretrain-v2
+stukenov/sozkz-corpus-clean-v3,SozKZ,401,apache-2.0,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-v3
+stukenov/sozkz-corpus-dedup-kk-web-v1,SozKZ,401,apache-2.0,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-dedup-kk-web-v1
+stukenov/sozkz-corpus-raw-kk-multi-v1,SozKZ,401,apache-2.0,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-raw-kk-multi-v1
+stukenov/sozkz-corpus-segmented-kk-v1,SozKZ,401,mit,Unknown,Versions may overlap. Compare against v3 once access confirmed.,https://huggingface.co/datasets/stukenov/sozkz-corpus-segmented-kk-v1
+wannaphong/wikipedia-monthly,Wikimedia review,200,cc-by-sa-4.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/wannaphong/wikipedia-monthly
+wikimedia/wikidata-title-desc,Wikimedia review,200,cc-by-sa-4.0,Found,Check kk full text vs metadata and overlap with Wikimedia before counting.,https://huggingface.co/datasets/wikimedia/wikidata-title-desc
+wikimedia/wikipedia,Reference,200,"cc-by-sa-3.0, gfdl",Found,Use one dated kk snapshot as comparison baseline.,https://huggingface.co/datasets/wikimedia/wikipedia

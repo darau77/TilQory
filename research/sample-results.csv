@@ -1,0 +1,4 @@
+Dataset,Complete nonempty rows,Whitespace words,Exact repeats,Rows sharing a 12-word sequence with any earlier row,Rows sharing 12 words with an earlier dataset,Words after exact deduplication
+PiotrSty/kazakh-open-corpus,1000,360849,0,311,0,360849
+kurumikz/Cleaned-Kazakh-Wikipedia,1000,285648,0,516,0,285648
+Abzalbek89/corpus_clean,1000,231480,0,36,17,231480

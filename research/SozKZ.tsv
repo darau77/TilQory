@@ -1,0 +1,18 @@
+Source	Raw	Clean	Pass rate	Type
+culturax	2,731,934	2,707,214	99.1%	Web crawl (CulturaX)
+madlad400	1,807,996	1,794,308	99.2%	Web crawl (MADLAD-400)
+hplt_new	2,637,330	2,204,165	83.6%	Web crawl (HPLT)
+mc4	2,371,528	1,906,763	80.4%	Web crawl (mC4)
+cc100	1,721,481	1,365,739	79.3%	Web crawl (CC-100)
+kazparc_sync	9,632,030	1,370,243	14.2%	Parallel corpus (KazParC)
+md_leipzig	1,706,485	1,128,122	66.1%	Leipzig corpora collection
+md_kazakhNews	3,264,273	288,247	8.8%	Kazakh news articles
+md_oscar	269,047	239,807	89.1%	OSCAR web corpus
+moscar	245,869	231,693	94.2%	OSCAR (secondary)
+kazparc	1,647,560	165,754	10.1%	Parallel corpus (KazParC)
+kazsandra	146,253	40,236	27.5%	Kazsandra corpus
+md_kazakhBooks	8,423	20,482	—	Kazakh literary texts*
+wikipedia	~20,000	~19,988	~99%	Kazakh Wikipedia
+belebele	900	488	54.2%	Belebele benchmark
+sib200	701	648	92.4%	SIB-200 benchmark
+wikiann	~1,000	~966	—	WikiANN NER

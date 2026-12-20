@@ -1,0 +1,5 @@
+work/
+__pycache__/
+.DS_Store
+sample-results.csv
+!research/sample-results.csv
