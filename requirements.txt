@@ -1,0 +1,4 @@
+numpy==1.26.4
+pyarrow==17.0.0
+lingua-language-detector==2.0.2
+tokenizers==0.20.3
