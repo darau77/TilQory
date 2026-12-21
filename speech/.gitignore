@@ -1,0 +1,8 @@
+.venv/
+base/
+data/
+model/
+*.log
+__pycache__/
+whisper.json
+fleurs.json
