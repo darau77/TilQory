@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TilQory · Kazakh speech</title>
+<style>
+body{background:#f2f5ef;color:#173732;font:16px system-ui;margin:5vw auto;padding:0 5vw;max-width:960px}
+header,section{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{font-weight:650;border-bottom:1px solid #bdd0c6;padding-bottom:20px}
+h1{font-size:clamp(32px,6vw,64px);letter-spacing:-.05em;margin:36px 0 12px}
+progress{width:100%;accent-color:#058365;height:20px}
+article{background:white;border-radius:14px;padding:20px;flex:1;min-width:130px}
+b{display:block;font-size:28px}section{margin:25px 0}p{line-height:1.6}
+li{padding:16px 0;display:flex;align-items:center;gap:20px;border-top:1px solid #bdd0c6}
+ul{padding:0}audio{flex:none;width:240px}small{color:#40675b}
+@media(max-width:680px){li{display:block}audio{display:block;margin-bottom:10px}}
+</style>
+<header>TilQory <small>ISSAI KSC v1.1 · Kazakh · Training split</small></header>
+<h1 id="hours"></h1><progress id="meter"></progress><section id="metrics"></section>
+<h2>Quality checks</h2><p id="checks"></p>
+<small>16 kHz mono · 1–30 seconds · Exact audio duplicates removed. Listen below to check transcript alignment.</small>
+<h2>Review clips</h2><ul></ul>
+<script>
+const stats=STATS_JSON, samples=SAMPLES_JSON;
+const el=id=>document.getElementById(id);
+el('hours').textContent=stats.hours.toFixed(2)+' of '+stats.goal+' hours';
+el('meter').max=stats.goal;el('meter').value=stats.hours;
+for(const [label,value] of Object.entries({'Accepted clips':stats.clips,'Rejected clips':Object.values(stats.rejected).reduce((a,b)=>a+b,0),'Average length':(stats.hours*3600/(stats.clips||1)).toFixed(1)+' s'})){
+const card=document.createElement('article'),n=document.createElement('b');n.textContent=value.toLocaleString();card.append(n,label);el('metrics').append(card)}
+el('checks').textContent=Object.entries(stats.rejected).map(([k,v])=>k+' ('+v+')').join(' · ')||'No clips rejected';
+for(const sample of samples){const li=document.createElement('li'),audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=sample.audio;li.append(audio,sample.text);document.querySelector('ul').append(li)}
+</script></html>
