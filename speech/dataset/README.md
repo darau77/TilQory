@@ -22,3 +22,22 @@ The filter requires a Cyrillic letter, 1–30 seconds of mono 16 kHz audio, RMS 
 ## Source and split
 
 [Khassanov et al., 2021, ISSAI Kazakh Speech Corpus](https://aclanthology.org/2021.eacl-main.58/), [KSC 335RS v1.1 mirror](https://huggingface.co/datasets/Shirali/ISSAI_KSC_335RS_v_1_1/tree/51cd488df39a5d8db011301580446195331bb773), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include filtering, deduplication, text normalization and local file organization. Only training shards are listed. Reserve the official dev split for tuning and test for final evaluation. Avoid double-counting KSC within KSC2. Common Voice and FLEURS are excluded from this collection. The earlier speech.py pilot still uses FLEURS and does not consume this manifest.
+
+## Expanding the curated collection
+
+Run these commands from the TilQory root on macOS with the original seven-shard train.jsonl and curated manifest in place. Use one writer at a time. The first command prepares separate evaluation and review data, and the second adds KSC training shards 7–13 inclusive. Increase --through for later batches. The downloader reuses verified files under work/asr/expansion. Rebuilding with a smaller range replaces the expanded snapshot.
+
+```sh
+export PYTHONPATH="$PWD/work/venv/lib/python3.9/site-packages"
+speech/.venv/bin/python speech/dataset/supplement.py
+speech/.venv/bin/python speech/dataset/expand.py --through 13
+open work/asr/expanded.html
+```
+
+The new training records pass the existing audio filters and a Cyrillic text check. Existing IDs, exact decoded PCM duplicates, previously held clips and exact normalized prompts from available FLEURS splits and the local code-switch evaluation are screened when adding clips. Distinct readings of the same sentence can remain. No speaker-disjoint or human alignment guarantee is made. Before publishing, expand.py reads all training clips back and checks hashes, sample counts, rates, channels and unique IDs.
+
+- work/asr/train_expanded.jsonl combines the original curated set with verified additions. train_added.jsonl contains the additions only. Resolve audio paths relative to work/asr.
+- expanded.json and expanded.html cover this snapshot. The original dashboard describes the original run.
+- [Tim2190 Kazakh Code-Switching ASR Benchmark](https://huggingface.co/datasets/Tim2190/kazakh-codeswitch-asr) is kept for evaluation only in codeswitch_eval.jsonl. It is labeled CC BY 4.0. Converted to mono 16 kHz with afconvert. Both references and per-clip source links are preserved.
+- [diaslmb/KSC2](https://huggingface.co/datasets/diaslmb/KSC2) shard 0 is kept separately in ksc2_review.jsonl. Original [ISSAI KSC2](https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2) includes earlier corpora. Original split membership and mirror licensing need confirmation before use. Review records may overlap training. Do not use these as an independent test.
+- From speech/, `.venv/bin/python train_small.py --expanded` uses a separate data/expanded checkpoint. Without that option the trainer still uses train_curated.jsonl and data/v02. Keep the chosen manifest unchanged for a resume.

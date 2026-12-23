@@ -13,10 +13,7 @@ from transformers.modeling_outputs import BaseModelOutput
 from speech import load, samples, encode, evaluate
 
 root = Path('../work/asr')
-out = Path('data/v02')
-out.mkdir(exist_ok=True)
 base = 'data/small'
-checkpoint = out/'resume.pt'
 
 
 def write(path, obj):
@@ -35,14 +32,20 @@ def benchmark(directory, rows):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--limit', type=int, default=0, help='Stop after this many clips, 0 for all')
+    parser.add_argument('--expanded', action='store_true',
+                        help='Start or resume a separate run with the expanded KSC manifest')
     args = parser.parse_args()
+    out = Path('data/expanded' if args.expanded else 'data/v02')
+    out.mkdir(exist_ok=True)
+    checkpoint = out/'resume.pt'
     test = samples()[:12]
     refs = [list(r[:2]) for r in test]
     assert refs == json.loads(Path('results.json').read_text())['held_out']
     def norm(t):
         return ' '.join(re.findall(r'\w+', t.casefold()))
     forbidden = {norm(t) for _, t in refs}
-    data = (root/'train_curated.jsonl').read_bytes()
+    manifest = 'train_expanded.jsonl' if args.expanded else 'train_curated.jsonl'
+    data = (root/manifest).read_bytes()
     digest = hashlib.sha256(data).hexdigest()
     rows = [r for r in map(json.loads, data.splitlines()) if norm(r['text']) not in forbidden]
     random.Random(42).shuffle(rows)
