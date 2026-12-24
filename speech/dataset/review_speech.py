@@ -1,5 +1,6 @@
 """Build an offline listening queue. Never modify training manifests."""
 import csv
+import re
 import json
 from collections import Counter
 from expand import HERE, OUT, verify, write, encode
@@ -15,6 +16,12 @@ def build():
             r = json.loads(line)
             r.setdefault('label', 'Caption • language unverified')
             rows.setdefault(r['audio'], r)
+    extra = OUT/'dialogue_review.jsonl'
+    if extra.exists():
+        for line in extra.open():
+            r=json.loads(line)
+            assert r['audio'] not in rows
+            rows[r['audio']]=r
     items = list(rows.values())
     verify(items)
     checked = {35:'speaker change',39:'overlap',57:'unclear boundary',
@@ -23,9 +30,9 @@ def build():
                414:'clipped onset',463:'overlap'}
     clear = {58,151,152,158,207,276,297,298,299,315,338,389,395,424,449}
     for r in items:
-        if r['video']=='teZw4ENXxQo' and int(r['id'].rsplit('-',3)[1]) in (0,10,11):
+        if r.get('video')=='teZw4ENXxQo' and int(r['id'].rsplit('-',3)[1]) in (0,10,11):
             r['caution']='background music'
-        if r['video']=='ygFnZxQRIj4' and 'index' in r:
+        if r.get('video')=='ygFnZxQRIj4' and 'index' in r:
             if r['index'] in clear:
                 r['listened']=True
             if r['index'] in checked:
@@ -54,7 +61,7 @@ def build():
                 raise ValueError('Existing audio in review queue')
     hits = Counter()
     for r in items:
-        text = ' '+ ' '.join(r['text'].lower().split())+' '
+        text = ' '+ ' '.join(re.findall('[а-яёәғқңөұүһі]+',r['text'].lower()))+' '
         r['matches'] = [t['form'] for t in terms if ' '+t['form']+' ' in text]
         hits.update(r['matches'])
     write('phrase_candidates.jsonl', encode([r for r in items if r['matches']]))
@@ -72,7 +79,7 @@ small{color:#406476}audio{display:block;width:100%;margin-top:12px}summary,butto
 Counts show text matches, including ambiguous uses.</p>
 <details><summary>Vocabulary • choose a phrase to filter</summary><div id="terms"></div></details>
 <p><input id="query" placeholder="Whole word or phrase"><select id="source">
-<option value="listened">AI shortlist</option><option value="caution">Flagged by listening</option><option value="">All clips</option><option value="priority">Listen first</option><option>FastConformer</option><option>Caption</option></select>
+<option value="listened">AI shortlist</option><option value="caution">Flagged by listening</option><option value="">All clips</option><option value="priority">Listen first</option><option>FastConformer</option><option>Caption</option><option value="KSC2">KSC2 vocabulary</option></select>
 <button id="reset">Clear</button></p><button id="save">Export decisions (0)</button>
 <small>Edits stay in this tab. Export before closing.</small><div id="count"></div><main></main><button id="more">Show more</button>
 <script>
@@ -114,7 +121,7 @@ function more(){
 }
 function refresh(){
  const term=q.value.trim().toLowerCase();
- filtered=rows.filter(r=>(['priority','listened','caution'].includes(s.value)?r[s.value]:r.label.startsWith(s.value))&&(!term||(' '+r.text.toLowerCase()+' ').includes(' '+term+' ')));
+ filtered=rows.filter(r=>(['priority','listened','caution'].includes(s.value)?r[s.value]:r.label.startsWith(s.value))&&(!term||(' '+r.text.toLowerCase().replace(/[^а-яёәғқңөұүһі]+/g,' ').trim()+' ').includes(' '+term+' ')));
  list.replaceChildren();el('count').textContent=filtered.length+' clips';offset=0;more();
 }
 for(const t of terms){

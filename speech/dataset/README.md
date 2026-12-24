@@ -115,3 +115,25 @@ the proposed wording, and select Accept or Reject. Editing after acceptance
 resets the decision to Pending. Export decisions before closing or reloading.
 The JSONL export includes pending edits and rejected clips, so it is not a
 training manifest. No decisions are uploaded or applied automatically.
+
+### Vocabulary expansion and KSC2 screening
+
+Run speech/dataset/dialogue.py using the Python environment above, then
+rerun review_speech.py and choose KSC2 vocabulary. The first run downloads
+about 1.7 GB from [diaslmb/KSC2](https://huggingface.co/datasets/diaslmb/KSC2).
+See [ISSAI's original corpus description](https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2)
+for the mix of speech sources. The mirror lacks program-level provenance.
+Do not infer dialogue, speaker identity or license from the mirror's metadata.
+
+The expanded TSV contains 300 search forms, including 67 labeled slang.
+The 252 editorial additions have illustrative examples, not corpus quotations.
+A string match does not establish meaning, register or pronunciation.
+For example, топ may mean a group, and от may refer to fire.
+
+Across shards 12, 65 and 95, 494 review clips (1.0899 hours) matched 67
+distinct forms. The additional 361 clips matching only да remain in
+ambiguous_da.jsonl outside the dashboard. 395 candidates failed the
+16 kHz mono requirement. The retained batch includes read speech.
+Exact audio and normalized transcript checks do not exclude near duplicates.
+The source, speaker and usage need review before any training use.
+No training manifest is modified. Review audio and reports stay local.
