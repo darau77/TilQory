@@ -76,3 +76,42 @@ and [Informburo](https://informburo.kz/kaz/masele/trendke-ainalgan-sleng-zastar-
 Editorial entries are suggestions. Interview numbers identify clip indices.
 Glosses and example sentences are illustrative. Do not automatically replace
 spoken forms with glosses or interpret a match as proof of slang usage.
+
+### FastConformer pilot and listening priorities
+
+Using the environment above, run these scripts from the project root.
+
+```sh
+speech/.venv/bin/python speech/dataset/benchmark.py
+speech/.venv/bin/python speech/dataset/screen.py
+speech/.venv/bin/python speech/dataset/review_speech.py
+```
+
+The benchmark uses the 12 held-out dev recordings in data/v02/baselines.json
+and the same 31 mixed clips for both transcription conventions. Scores are
+corpus edit rates after case folding and tokenizing alphanumeric runs.
+CER includes the spaces between tokens. Decode times exclude loading and I/O.
+This pilot compares decoders without a language model on four CPU threads.
+See work/asr/fastconformer.json for counts and timings.
+
+| Reference | Greedy WER / CER | Beam WER / CER |
+| --- | --- | --- |
+| Read | 13.38% / 7.46% | 12.74% / 7.37% |
+| Mixed verbatim | 21.51% / 7.23% | 20.96% / 6.97% |
+| Mixed written | 9.83% / 2.98% | 9.45% / 2.72% |
+
+Screening prioritizes 98 unique caption matches (352 seconds) in the
+Listen first dashboard filter. The other 1,695 clips are in hold.jsonl.
+Source flags are precautionary. Agreement with the model favors easy clips
+and cannot establish correctness. Keep both groups out of training until
+reviewed, and never use this filtered queue to estimate general accuracy.
+
+The listening dashboard defaults to an AI shortlist. An additional listening
+pass flagged 14 clips, including three of the 98 caption matches with music.
+The Listen first filter therefore shows 95. The AI shortlist contains 15
+interview clips plus seven if the local seed is available. These are review
+subsets and must not be counted as additional hours. Replay the audio, edit
+the proposed wording, and select Accept or Reject. Editing after acceptance
+resets the decision to Pending. Export decisions before closing or reloading.
+The JSONL export includes pending edits and rejected clips, so it is not a
+training manifest. No decisions are uploaded or applied automatically.
